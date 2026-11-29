@@ -69,6 +69,14 @@ python3 -m http.server 8080
 # Open http://localhost:8080/frontend/puzzle.html
 ```
 
+### Printable PDF Workbooks (local CLI)
+```bash
+# Cover with instructions, counting puzzles per language, answer key, score log
+uv run python -m backend.app.cli workbook --languages zh-TW --name Mom -o workbooks/mom.pdf
+uv run python -m backend.app.cli workbook --languages vietnamese,zh-TW,english,spanish --puzzles 2 -o workbooks/dad.pdf
+```
+Change `--seed` for a fresh set of pages. `--level challenge` uses larger grids with more colors; `--puzzles N` limits the puzzles per language (easiest first). Every page is written in its own language; all reader-facing text lives in `TEXT` in `services/workbook.py`. Output is US Letter; `workbooks/` is git-ignored.
+
 ### Deploy to Vercel
 ```bash
 vercel --prod
@@ -144,7 +152,9 @@ Located in `backend/app/`:
 - `constants/colors.py` — ColorToken enum with hex values
 - `constants/color_labels.py` — Language enum and label lookup
 - `models/puzzle.py` — PuzzleCell, PuzzleGrid, PuzzleMetadata dataclasses
-- `services/puzzle_generator.py` — Deterministic puzzle generation with seed support
+- `services/puzzle_generator.py` — Deterministic puzzle generation with seed support (`grid_size` 2-8, default 8)
+- `services/workbook.py` — Builds the printable workbook as HTML and converts it to PDF with WeasyPrint
+- `cli.py` — Local command-line entry point (`workbook` command)
 
 ### Agent OS Workflow
 
