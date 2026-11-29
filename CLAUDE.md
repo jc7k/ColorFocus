@@ -116,7 +116,7 @@ ColorFocus/
 ### Data Flow: Shared JSON → Platform Constants
 
 The `/shared/` directory contains JSON files that serve as the single source of truth:
-- `colors.json` — 8 color tokens (BLUE, ORANGE, PURPLE, BLACK, CYAN, AMBER, MAGENTA, GRAY) with hex values
+- `colors.json` — 8 color tokens (BLACK, BROWN, PURPLE, BLUE, GRAY, PINK, ORANGE, YELLOW) with hex values
 - `color_labels.json` — Multi-language labels (Chinese, English, Spanish, Vietnamese)
 - `ui_text.json` — Full UI localization strings
 
@@ -189,8 +189,8 @@ Workflow: `/shape-spec` → `/write-spec` → `/create-tasks` → `/implement-ta
 Font sizing uses multipliers based on longest word per language:
 - Chinese: 1.15 (single character)
 - Vietnamese: 2.6 (3-5 characters)
-- English: 4.2 (MAGENTA = 7 chars)
-- Spanish: 4.2 (NARANJA = 7 chars)
+- English: 4.2 (PURPLE/ORANGE/YELLOW = 6 chars)
+- Spanish: 4.2 (AMARILLO = 8 chars)
 
 Formula: `fontSize = (cellWidth * 0.8) / languageMultiplier`
 
