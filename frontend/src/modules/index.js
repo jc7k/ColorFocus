@@ -32,13 +32,6 @@ import {
   setGeneratePuzzleCallback
 } from './ui.js';
 import {
-  signInWithGoogle,
-  signOut,
-  initAuthListener,
-  checkExistingSession,
-  savePuzzleHistory
-} from './auth.js';
-import {
   toggleTileSelection,
   clearAllSelections,
   handleGridKeydown
@@ -56,6 +49,9 @@ import {
   checkAnswers,
   clearAnswers,
   toggleAnswerKey,
+  renderStats,
+  exportHistory,
+  importHistoryFile,
   randomSeed,
   hideStroopWarningPanel,
   setMistakeCallbacks
@@ -120,12 +116,17 @@ function initEventListeners() {
   document.getElementById('aboutModalClose').addEventListener('click', closeModal);
   document.getElementById('modalBackdrop').addEventListener('click', handleBackdropClick);
 
+  // History export / import
+  const importFileInput = document.getElementById('importHistoryFile');
+  document.getElementById('exportHistoryBtn').addEventListener('click', exportHistory);
+  document.getElementById('importHistoryBtn').addEventListener('click', () => importFileInput.click());
+  importFileInput.addEventListener('change', () => {
+    importHistoryFile(importFileInput.files[0]);
+    importFileInput.value = '';
+  });
+
   // Modal settings controls
   document.getElementById('modalGridSize').addEventListener('change', updateModalColorDropdownOptions);
-
-  // Auth event listeners
-  document.getElementById('loginBtn').addEventListener('click', signInWithGoogle);
-  document.getElementById('logoutBtn').addEventListener('click', signOut);
 }
 
 // ===========================================
@@ -148,9 +149,8 @@ function initApp() {
   // Initialize UI text with current language
   updateAllUIText();
 
-  // Initialize auth
-  initAuthListener();
-  checkExistingSession();
+  // Show saved progress stats
+  renderStats();
 
   // Initial puzzle generation
   generatePuzzleWithCallbacks();

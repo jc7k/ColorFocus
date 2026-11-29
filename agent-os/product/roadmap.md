@@ -20,17 +20,17 @@
 
 9. [x] Chinese Character Labels — Add single-character Chinese labels as an alternative identifier for each color token, supporting users who may benefit from dual-coding. `XS`
 
-10. [x] Basic User Authentication — Implement simple user accounts to enable puzzle history and progress tracking across sessions. `M`
+10. [-] Basic User Authentication — Dropped (2026-11-29). ColorFocus is a single-user personal exercise app; the Google sign-in was never configured and saved nothing, so it was removed. Was: implement simple user accounts to enable puzzle history and progress tracking across sessions. `M`
 
-11. [ ] Puzzle History Storage — Store completed puzzles with timestamps, user answers, and accuracy for each authenticated user. `S`
+11. [x] Puzzle History Storage — Replaced by local storage: save each checked puzzle (timestamp, settings, accuracy) in the browser's `localStorage`, no account needed. `S`
 
 ## Phase 2: Scoring and Caregiver Features
 
 12. [ ] Scoring Metrics Calculation — Calculate and store detailed metrics including accuracy percentage, completion time, error distribution by color, and Stroop interference patterns. `M`
 
-13. [ ] User Progress Dashboard — Create a personal dashboard showing recent puzzle completions, accuracy trends, and average completion times over configurable time periods. `M`
+13. [x] User Progress Dashboard — Replaced by a small local stats panel (puzzles completed, recent accuracy, streak) read from the locally saved history. Was: a personal dashboard with accuracy trends and completion times over configurable periods. `M`
 
-14. [ ] Caregiver Account Linking — Enable caregiver accounts to be linked to user accounts with appropriate permissions for viewing progress data. `S`
+14. [ ] Caregiver Account Linking — Enable caregiver accounts to be linked to user accounts with appropriate permissions for viewing progress data. Would need user accounts, which were dropped (see item 10). `S`
 
 15. [ ] Caregiver Dashboard — Build a dedicated dashboard for caregivers showing linked users' activity summaries, engagement patterns, and performance trends. `M`
 

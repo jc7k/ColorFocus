@@ -18,7 +18,7 @@ Core technology decisions and rationale.
 | Language | Python 3.11+ | Type hints, StrEnum support |
 | Package manager | uv | Speed + simplicity |
 | Testing | pytest | Standard, well-supported |
-| Database | Supabase (future) | Managed PostgreSQL + Auth |
+| Database | None | Single-user app; data stays in browser localStorage |
 
 ## Hosting
 

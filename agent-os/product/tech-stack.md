@@ -99,8 +99,8 @@
 ## Third-Party Services
 
 ### Authentication
-- **Approach:** Custom JWT-based authentication
-- **Rationale:** Simple user accounts without social login complexity. Custom implementation ensures full control over session management and caregiver linking logic.
+- **Approach:** None. The app is single-user with no accounts; the Google sign-in (Supabase OAuth) was removed on 2026-11-29.
+- **Rationale:** Results stay in the browser's `localStorage`. Accounts become worth it again only if cross-device sync or caregiver views are wanted.
 
 ### PDF Generation
 - **Library:** WeasyPrint (Python) or react-pdf (frontend)

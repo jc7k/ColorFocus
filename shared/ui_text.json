@@ -335,34 +335,6 @@
     "vietnamese": "Am thanh chon",
     "japanese": "選択音"
   },
-  "signin_btn": {
-    "zh-TW": "使用 Google 登入",
-    "english": "Sign in with Google",
-    "spanish": "Iniciar sesion con Google",
-    "vietnamese": "Dang nhap bang Google",
-    "japanese": "Googleでログイン"
-  },
-  "signout_btn": {
-    "zh-TW": "登出",
-    "english": "Sign out",
-    "spanish": "Cerrar sesion",
-    "vietnamese": "Dang xuat",
-    "japanese": "ログアウト"
-  },
-  "auth_error_signin": {
-    "zh-TW": "登入失敗，請稍後再試",
-    "english": "Sign in failed. Please try again.",
-    "spanish": "Error al iniciar sesion. Intentelo de nuevo.",
-    "vietnamese": "Dang nhap that bai. Vui long thu lai.",
-    "japanese": "ログインできませんでした。もう一度お試しください。"
-  },
-  "auth_error_signout": {
-    "zh-TW": "登出失敗，請稍後再試",
-    "english": "Sign out failed. Please try again.",
-    "spanish": "Error al cerrar sesion. Intentelo de nuevo.",
-    "vietnamese": "Dang xuat that bai. Vui long thu lai.",
-    "japanese": "ログアウトできませんでした。もう一度お試しください。"
-  },
   "settings_title": {
     "zh-TW": "設定",
     "english": "Settings",
@@ -726,5 +698,68 @@
     "spanish": "Intenta usar la funcion de seleccion para marcar y seguir las casillas. Organiza tu conteo por color y verifica cada conteo antes de pasar al siguiente.",
     "vietnamese": "Hay thu su dung tinh nang chon de danh dau va theo doi cac o. To chuc viec dem theo mau va kiem tra kep moi so dem truoc khi chuyen sang mau tiep theo.",
     "japanese": "選択機能を使ってマスに印をつけ、確認しましょう。色ごとに整理して数え、次の色に進む前にそれぞれの数をもう一度確かめてください。"
+  },
+  "stats_header": {
+    "zh-TW": "我的進度",
+    "english": "Your Progress",
+    "spanish": "Tu progreso",
+    "vietnamese": "Tien do cua ban",
+    "japanese": "あなたの記録"
+  },
+  "stats_completed": {
+    "zh-TW": "已完成題數",
+    "english": "Puzzles completed",
+    "spanish": "Rompecabezas completados",
+    "vietnamese": "So cau do da hoan thanh",
+    "japanese": "完了したパズル"
+  },
+  "stats_recent_accuracy": {
+    "zh-TW": "準確率（最近 10 題）",
+    "english": "Accuracy (last 10)",
+    "spanish": "Precision (ultimos 10)",
+    "vietnamese": "Do chinh xac (10 lan gan nhat)",
+    "japanese": "正答率（直近10回）"
+  },
+  "stats_streak": {
+    "zh-TW": "連續天數",
+    "english": "Day streak",
+    "spanish": "Dias seguidos",
+    "vietnamese": "So ngay lien tiep",
+    "japanese": "連続日数"
+  },
+  "history_export_btn": {
+    "zh-TW": "匯出紀錄",
+    "english": "Export history",
+    "spanish": "Exportar historial",
+    "vietnamese": "Xuat lich su",
+    "japanese": "記録を書き出す"
+  },
+  "history_import_btn": {
+    "zh-TW": "匯入紀錄",
+    "english": "Import history",
+    "spanish": "Importar historial",
+    "vietnamese": "Nhap lich su",
+    "japanese": "記録を読み込む"
+  },
+  "history_import_success": {
+    "zh-TW": "已匯入 {count} 筆新紀錄。",
+    "english": "Imported {count} new results.",
+    "spanish": "Se importaron {count} resultados nuevos.",
+    "vietnamese": "Da nhap {count} ket qua moi.",
+    "japanese": "新しい記録を{count}件読み込みました。"
+  },
+  "history_import_error": {
+    "zh-TW": "無法讀取這個檔案。請選擇 ColorFocus 匯出的紀錄檔。",
+    "english": "This file could not be read. Please choose a history file exported from ColorFocus.",
+    "spanish": "No se pudo leer este archivo. Elige un archivo de historial exportado desde ColorFocus.",
+    "vietnamese": "Khong the doc tep nay. Hay chon tep lich su da xuat tu ColorFocus.",
+    "japanese": "このファイルを読み込めませんでした。ColorFocusで書き出した記録ファイルを選んでください。"
+  },
+  "history_empty": {
+    "zh-TW": "目前還沒有紀錄。",
+    "english": "No results saved yet.",
+    "spanish": "Aun no hay resultados guardados.",
+    "vietnamese": "Chua co ket qua nao duoc luu.",
+    "japanese": "まだ記録がありません。"
   }
 }

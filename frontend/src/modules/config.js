@@ -87,19 +87,6 @@ export function validateLanguage(lang) {
 }
 
 /**
- * Check that an avatar URL is an HTTPS image from Google's user-content servers
- */
-export function isTrustedAvatarUrl(url) {
-  if (typeof url !== 'string') return false;
-  try {
-    const parsed = new URL(url);
-    return parsed.protocol === 'https:' && parsed.hostname.endsWith('.googleusercontent.com');
-  } catch {
-    return false;
-  }
-}
-
-/**
  * Validate grid size selection
  */
 export function validateGridSize(size) {

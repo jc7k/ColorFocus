@@ -7,7 +7,7 @@ import { ALL_COLOR_TOKENS, sanitizeNumber } from './config.js';
 import { colorsJson, colorLabelsJson } from './data.js';
 import * as state from './state.js';
 import { getUIText } from './ui.js';
-import { savePuzzleHistory } from './auth.js';
+import { addRecord, loadHistory, computeStats, exportFileName, importHistory } from './history.js';
 
 // ===========================================
 // STROOP INTERFERENCE HELPERS
@@ -276,6 +276,9 @@ export function renderAnswerKey() {
 let calculateDiscrepanciesCallback = null;
 let updateIdentifyButtonCallback = null;
 
+// Puzzle whose result is already in the history (only the first answered check of a puzzle counts)
+let savedPuzzle = null;
+
 export function setMistakeCallbacks(calcDiscrepancies, updateButton) {
   calculateDiscrepanciesCallback = calcDiscrepancies;
   updateIdentifyButtonCallback = updateButton;
@@ -290,18 +293,17 @@ export function checkAnswers() {
   state.setHasChecked(true);
   let correctCount = 0;
   let totalOff = 0;
+  let anyAnswered = false;
 
   const maxValue = state.currentGridSize * state.currentGridSize;
-  const userAnswersObj = {};
 
   state.activeColors.forEach(token => {
     const input = document.getElementById(`answer-${token}`);
     const item = document.getElementById(`answer-item-${token}`);
     const correctSpan = document.getElementById(`correct-${token}`);
     const userAnswer = sanitizeNumber(input.value, 0, maxValue, 0);
+    if (input.value !== '') anyAnswered = true;
     const correct = state.correctAnswers[token];
-
-    userAnswersObj[token] = userAnswer;
 
     input.classList.remove('correct', 'incorrect');
     item.classList.remove('correct', 'incorrect');
@@ -321,10 +323,80 @@ export function checkAnswers() {
 
   showResults(correctCount, state.activeColors.length, totalOff);
 
-  if (state.currentUser) {
-    const accuracy = Math.round((correctCount / state.activeColors.length) * 100);
-    savePuzzleHistory(userAnswersObj, accuracy);
+  // Save once per puzzle, and not when Check is pressed with nothing filled in
+  if (anyAnswered && state.currentPuzzle !== savedPuzzle) {
+    savedPuzzle = state.currentPuzzle;
+    addRecord({
+      date: new Date().toISOString(),
+      seed: state.currentSeed,
+      gridSize: state.currentGridSize,
+      colors: state.activeColors.length,
+      difficulty: state.currentDifficulty,
+      language: state.currentLanguage,
+      correct: correctCount,
+      total: state.activeColors.length,
+      totalOff
+    });
+    renderStats();
   }
+}
+
+/**
+ * Show stats from the locally saved history in the progress panel
+ */
+export function renderStats() {
+  const stats = computeStats(loadHistory());
+  document.getElementById('statsCompleted').textContent = String(stats.completed);
+  document.getElementById('statsAccuracy').textContent = stats.recentAccuracy === null ? '-' : `${stats.recentAccuracy}%`;
+  document.getElementById('statsStreak').textContent = String(stats.streak);
+}
+
+function showHistoryMessage(text) {
+  document.getElementById('historyMessage').textContent = text;
+}
+
+/**
+ * Download the saved history as a JSON file
+ */
+export function exportHistory() {
+  const history = loadHistory();
+  if (history.length === 0) {
+    showHistoryMessage(getUIText('history_empty'));
+    return;
+  }
+  showHistoryMessage('');
+  const url = URL.createObjectURL(new Blob([JSON.stringify(history, null, 2)], { type: 'application/json' }));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = exportFileName();
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+/**
+ * Merge a chosen JSON file into the saved history
+ */
+export function importHistoryFile(file) {
+  if (!file) return;
+  const fail = () => showHistoryMessage(getUIText('history_import_error'));
+  if (file.size > 2000000) {
+    fail();
+    return;
+  }
+  const reader = new FileReader();
+  reader.onerror = fail;
+  reader.onload = () => {
+    const added = importHistory(String(reader.result));
+    if (added === null) {
+      fail();
+      return;
+    }
+    showHistoryMessage(getUIText('history_import_success').replace('{count}', String(added)));
+    renderStats();
+  };
+  reader.readAsText(file);
 }
 
 /**

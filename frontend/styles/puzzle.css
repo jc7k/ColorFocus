@@ -140,63 +140,6 @@ h1 {
   outline: none;
   box-shadow: 0 0 0 3px rgba(139, 105, 20, 0.2);
 }
-/* Auth Section Styles */
-.auth-section {
-  display: flex;
-  align-items: center;
-  gap: var(--space-md);
-  margin-bottom: var(--space-xl);
-}
-.auth-btn {
-  padding: var(--space-md) var(--space-lg);
-  background: var(--color-accent);
-  color: white;
-  border: none;
-  border-radius: var(--radius-pill);
-  font-size: 0.875rem;
-  font-weight: var(--font-weight-medium);
-  cursor: pointer;
-  transition: all var(--transition-normal);
-  display: flex;
-  align-items: center;
-  gap: var(--space-sm);
-  min-height: var(--btn-min-height);
-}
-.auth-btn:hover {
-  background: var(--color-accent-hover);
-  transform: scale(1.02);
-}
-.auth-btn:active {
-  transform: scale(0.98);
-}
-.auth-btn.secondary {
-  background: var(--color-bg-surface);
-  color: var(--color-text-primary);
-  border: 1px solid var(--color-border);
-}
-.auth-btn.secondary:hover {
-  background: var(--color-bg-hover);
-}
-.user-info {
-  display: flex;
-  align-items: center;
-  gap: var(--space-md);
-}
-.user-avatar {
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  border: 2px solid var(--color-border);
-}
-.user-name {
-  font-size: 0.875rem;
-  color: var(--color-text-primary);
-  font-weight: var(--font-weight-medium);
-  max-width: 150px;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
 .controls {
   display: flex;
   gap: var(--space-lg);
@@ -1066,6 +1009,36 @@ button.success:hover {
 }
 
 /* Donation QR Code Section */
+/* Progress Section (local history stats) */
+.stats-section {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-card);
+  margin-top: var(--space-xl);
+}
+.stats-section h2 {
+  font-size: 1rem;
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-lg);
+  color: var(--color-text-primary);
+}
+.stats-section .results-summary {
+  margin-bottom: var(--space-lg);
+}
+.stats-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+.stats-message {
+  margin-top: var(--space-md);
+  font-size: 0.9375rem;
+  color: var(--color-text-primary);
+}
+.stats-message:empty {
+  display: none;
+}
 .donation-section {
   background: var(--color-bg-card);
   border-radius: var(--radius-lg);
@@ -1386,23 +1359,6 @@ button.success:hover {
     font-size: 0.75rem;
     padding: var(--space-xs) var(--space-sm);
   }
-  .auth-section {
-    flex-wrap: wrap;
-    gap: var(--space-xs);
-  }
-  .auth-btn {
-    font-size: 0.8rem;
-    padding: var(--space-xs) var(--space-sm);
-    min-height: var(--btn-min-height);
-  }
-  .user-avatar {
-    width: 28px;
-    height: 28px;
-  }
-  .user-name {
-    font-size: 0.8rem;
-    max-width: 100px;
-  }
   .controls {
     gap: var(--space-sm);
   }
@@ -1629,9 +1585,6 @@ button.success:hover {
   .donation-label {
     font-size: 0.75rem;
   }
-  .user-name {
-    display: none;
-  }
 }
 
 /* High contrast mode support */
@@ -1658,10 +1611,10 @@ button.success:hover {
    ======================================== */
 @media print {
   /* Hide unnecessary UI elements */
-  .auth-section,
   .controls,
   .answer-section,
   .answer-key-section,
+  .stats-section,
   .donation-section,
   .modal-backdrop,
   .modal,

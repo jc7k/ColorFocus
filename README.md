@@ -43,7 +43,9 @@ I built this app so she can use it to practice and rehab during her recovery fro
 
 ### Persistence
 - **Preference Storage** - Language, difficulty, grid size, spacing, and sound settings saved via localStorage
-- **Google OAuth** - Optional sign-in via Supabase for future cross-device sync
+- **Progress Stats** - Each checked puzzle is saved in the browser (`localStorage`); a "Your Progress" panel shows puzzles completed, accuracy over the last 10 puzzles, and a day streak
+- **Export / Import History** - Two buttons in the progress panel save the history as a JSON file (for backup or moving to another device) and load it back; importing merges and never removes existing results
+- **No Accounts** - Nothing is sent to a server; everything stays in the browser on this device. Clearing site data erases the history
 
 ## Supported Languages
 
@@ -115,7 +117,6 @@ python3 -m http.server 8080
 - **Frontend:** HTML, CSS, JavaScript (vanilla) - Single-file architecture
 - **Backend:** Python 3.11+, pytest
 - **Shared:** JSON source of truth for cross-platform color constants
-- **Auth:** Supabase (Google OAuth)
 - **Hosting:** Vercel (static frontend)
 - **Design:** Apple-esque design system with CSS custom properties
 

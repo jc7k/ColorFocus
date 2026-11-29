@@ -73,8 +73,6 @@ python:
     description: uv package manager, pyproject.toml, Python 3.11+
 
 security:
-  auth-patterns:
-    description: Supabase OAuth integration, session handling, API key safety
   content-security-policy:
     description: CSP header configuration for XSS prevention
   input-sanitization:

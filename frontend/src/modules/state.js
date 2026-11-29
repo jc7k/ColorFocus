@@ -74,11 +74,6 @@ export let currentModal = null;
 export let previouslyFocusedElement = null;
 
 // ===========================================
-// AUTH STATE
-// ===========================================
-export let currentUser = null;
-
-// ===========================================
 // STATE SETTERS
 // ===========================================
 
@@ -117,7 +112,6 @@ export function setCurrentColorCount(count) { currentColorCount = count; }
 export function setCurrentCongruentCount(count) { currentCongruentCount = count; }
 export function setCurrentModal(modal) { currentModal = modal; }
 export function setPreviouslyFocusedElement(el) { previouslyFocusedElement = el; }
-export function setCurrentUser(user) { currentUser = user; }
 
 // ===========================================
 // STATE RESET FUNCTIONS
