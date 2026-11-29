@@ -7,7 +7,6 @@ import { ALL_COLOR_TOKENS, sanitizeNumber } from './config.js';
 import { colorsJson, colorLabelsJson } from './data.js';
 import * as state from './state.js';
 import { getUIText } from './ui.js';
-import { savePuzzleHistory } from './auth.js';
 
 // ===========================================
 // STROOP INTERFERENCE HELPERS
@@ -292,7 +291,6 @@ export function checkAnswers() {
   let totalOff = 0;
 
   const maxValue = state.currentGridSize * state.currentGridSize;
-  const userAnswersObj = {};
 
   state.activeColors.forEach(token => {
     const input = document.getElementById(`answer-${token}`);
@@ -300,8 +298,6 @@ export function checkAnswers() {
     const correctSpan = document.getElementById(`correct-${token}`);
     const userAnswer = sanitizeNumber(input.value, 0, maxValue, 0);
     const correct = state.correctAnswers[token];
-
-    userAnswersObj[token] = userAnswer;
 
     input.classList.remove('correct', 'incorrect');
     item.classList.remove('correct', 'incorrect');
@@ -320,11 +316,6 @@ export function checkAnswers() {
   });
 
   showResults(correctCount, state.activeColors.length, totalOff);
-
-  if (state.currentUser) {
-    const accuracy = Math.round((correctCount / state.activeColors.length) * 100);
-    savePuzzleHistory(userAnswersObj, accuracy);
-  }
 }
 
 /**

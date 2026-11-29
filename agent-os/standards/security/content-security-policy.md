@@ -7,10 +7,10 @@ CSP header to prevent XSS and injection attacks.
 ```html
 <meta http-equiv="Content-Security-Policy" content="
   default-src 'self';
-  script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net;
+  script-src 'self' 'unsafe-inline';
   style-src 'self' 'unsafe-inline';
-  img-src 'self' data: https://lh3.googleusercontent.com;
-  connect-src 'self' https://*.supabase.co;
+  img-src 'self' data:;
+  connect-src 'self';
 ">
 ```
 
@@ -19,10 +19,10 @@ CSP header to prevent XSS and injection attacks.
 | Directive | Allowed | Why |
 |-----------|---------|-----|
 | `default-src` | 'self' | Baseline: only same-origin |
-| `script-src` | 'self', 'unsafe-inline', cdn.jsdelivr.net | Inline JS in single-file, Supabase SDK |
+| `script-src` | 'self', 'unsafe-inline' | Same-origin modules, inline JS |
 | `style-src` | 'self', 'unsafe-inline' | Inline CSS in single-file |
-| `img-src` | 'self', data:, lh3.googleusercontent.com | User avatars from Google |
-| `connect-src` | 'self', *.supabase.co | API calls to Supabase |
+| `img-src` | 'self', data: | Local images and inline SVG |
+| `connect-src` | 'self' | Fetching the shared JSON files |
 
 ## Known Tradeoffs
 

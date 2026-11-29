@@ -11,10 +11,7 @@ Deployment environments and configuration.
 
 ## Environment Variables
 
-Set in Vercel dashboard (not in code):
-
-- `SUPABASE_URL` — Supabase project URL (future)
-- `SUPABASE_ANON_KEY` — Supabase public API key (future)
+None are needed today: the app is static and has no backend services. If one is added, set it in the Vercel dashboard (not in code).
 
 **Never commit secrets to git.**
 

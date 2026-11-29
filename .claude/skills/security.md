@@ -4,9 +4,6 @@ Apply security standards from this project.
 
 ## Standards
 
-@agent-os/standards/security/auth-patterns.md
-  <!-- Supabase OAuth integration, session handling, API key safety -->
-
 @agent-os/standards/security/content-security-policy.md
   <!-- CSP header configuration for XSS prevention -->
 

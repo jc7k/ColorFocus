@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://lh3.googleusercontent.com; connect-src 'self' https://*.supabase.co;">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self';">
   <title>ColorFocus - Stroop Puzzle</title>
   <link rel="stylesheet" href="/frontend/styles/puzzle.css">
 </head>
@@ -11,16 +11,6 @@
   <a href="#puzzleGrid" class="skip-link">Skip to puzzle</a>
   <h1 id="pageTitle">ColorFocus Stroop Puzzle</h1>
   <p class="subtitle" id="subtitle">Count the INK colors, not the word meanings!</p>
-
-  <!-- Auth Section -->
-  <div class="auth-section" id="authSection">
-    <button id="loginBtn" class="auth-btn" data-i18n="signin_btn">Sign in with Google</button>
-    <div id="userInfo" class="user-info" style="display: none;">
-      <img id="userAvatar" class="user-avatar" alt="User avatar" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2394a3b8'%3E%3Ccircle cx='12' cy='8' r='4'/%3E%3Cpath d='M12 14c-6 0-8 3-8 6v1h16v-1c0-3-2-6-8-6z'/%3E%3C/svg%3E">
-      <span id="userName" class="user-name"></span>
-      <button id="logoutBtn" class="auth-btn secondary" data-i18n="signout_btn">Sign out</button>
-    </div>
-  </div>
 
   <div class="controls">
     <div class="controls-main">

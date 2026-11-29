@@ -32,13 +32,6 @@ import {
   setGeneratePuzzleCallback
 } from './ui.js';
 import {
-  signInWithGoogle,
-  signOut,
-  initAuthListener,
-  checkExistingSession,
-  savePuzzleHistory
-} from './auth.js';
-import {
   toggleTileSelection,
   clearAllSelections,
   handleGridKeydown
@@ -122,10 +115,6 @@ function initEventListeners() {
 
   // Modal settings controls
   document.getElementById('modalGridSize').addEventListener('change', updateModalColorDropdownOptions);
-
-  // Auth event listeners
-  document.getElementById('loginBtn').addEventListener('click', signInWithGoogle);
-  document.getElementById('logoutBtn').addEventListener('click', signOut);
 }
 
 // ===========================================
@@ -147,10 +136,6 @@ function initApp() {
 
   // Initialize UI text with current language
   updateAllUIText();
-
-  // Initialize auth
-  initAuthListener();
-  checkExistingSession();
 
   // Initial puzzle generation
   generatePuzzleWithCallbacks();

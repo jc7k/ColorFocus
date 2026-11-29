@@ -13,4 +13,4 @@ All canonical data lives in `/shared/*.json`. Platform consumers (Python, TypeSc
 - Python: Load via `pathlib` relative to module location
 - Changes to shared JSON require updating both platform tests
 
-**Why:** Ensures Python backend and TypeScript frontend stay in sync as we migrate to Vercel + Supabase multi-platform deployment.
+**Why:** Ensures Python backend and TypeScript frontend stay in sync.

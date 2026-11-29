@@ -1,3 +1,4 @@
 # Not part of the site: keep out of Vercel deployments
 workbooks/
 .env*
+do-work/
