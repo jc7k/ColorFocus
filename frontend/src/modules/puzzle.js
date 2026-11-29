@@ -133,8 +133,8 @@ export function calculatePuzzleFontSize() {
   // Language-based width multipliers (based on longest word character count)
   // zh-TW: single characters = 1.15
   // vietnamese: 3-5 chars = 2.6
-  // english: MAGENTA = 7 chars = 4.2
-  // spanish: NARANJA = 7 chars = 4.2
+  // english: PURPLE/ORANGE/YELLOW = 6 chars = 4.2
+  // spanish: AMARILLO = 8 chars = 4.2
   const widthMultipliers = {
     'zh-TW': 1.15,
     english: 4.2,
