@@ -50,6 +50,8 @@ import {
   clearAnswers,
   toggleAnswerKey,
   renderStats,
+  exportHistory,
+  importHistoryFile,
   randomSeed,
   hideStroopWarningPanel,
   setMistakeCallbacks
@@ -113,6 +115,15 @@ function initEventListeners() {
   document.getElementById('settingsModalClose').addEventListener('click', closeModal);
   document.getElementById('aboutModalClose').addEventListener('click', closeModal);
   document.getElementById('modalBackdrop').addEventListener('click', handleBackdropClick);
+
+  // History export / import
+  const importFileInput = document.getElementById('importHistoryFile');
+  document.getElementById('exportHistoryBtn').addEventListener('click', exportHistory);
+  document.getElementById('importHistoryBtn').addEventListener('click', () => importFileInput.click());
+  importFileInput.addEventListener('change', () => {
+    importHistoryFile(importFileInput.files[0]);
+    importFileInput.value = '';
+  });
 
   // Modal settings controls
   document.getElementById('modalGridSize').addEventListener('change', updateModalColorDropdownOptions);

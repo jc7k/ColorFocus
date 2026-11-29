@@ -726,5 +726,40 @@
     "spanish": "Dias seguidos",
     "vietnamese": "So ngay lien tiep",
     "japanese": "連続日数"
+  },
+  "history_export_btn": {
+    "zh-TW": "匯出紀錄",
+    "english": "Export history",
+    "spanish": "Exportar historial",
+    "vietnamese": "Xuat lich su",
+    "japanese": "記録を書き出す"
+  },
+  "history_import_btn": {
+    "zh-TW": "匯入紀錄",
+    "english": "Import history",
+    "spanish": "Importar historial",
+    "vietnamese": "Nhap lich su",
+    "japanese": "記録を読み込む"
+  },
+  "history_import_success": {
+    "zh-TW": "已匯入 {count} 筆新紀錄。",
+    "english": "Imported {count} new results.",
+    "spanish": "Se importaron {count} resultados nuevos.",
+    "vietnamese": "Da nhap {count} ket qua moi.",
+    "japanese": "新しい記録を{count}件読み込みました。"
+  },
+  "history_import_error": {
+    "zh-TW": "無法讀取這個檔案。請選擇 ColorFocus 匯出的紀錄檔。",
+    "english": "This file could not be read. Please choose a history file exported from ColorFocus.",
+    "spanish": "No se pudo leer este archivo. Elige un archivo de historial exportado desde ColorFocus.",
+    "vietnamese": "Khong the doc tep nay. Hay chon tep lich su da xuat tu ColorFocus.",
+    "japanese": "このファイルを読み込めませんでした。ColorFocusで書き出した記録ファイルを選んでください。"
+  },
+  "history_empty": {
+    "zh-TW": "目前還沒有紀錄。",
+    "english": "No results saved yet.",
+    "spanish": "Aun no hay resultados guardados.",
+    "vietnamese": "Chua co ket qua nao duoc luu.",
+    "japanese": "まだ記録がありません。"
   }
 }

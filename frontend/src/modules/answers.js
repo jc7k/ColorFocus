@@ -7,7 +7,7 @@ import { ALL_COLOR_TOKENS, sanitizeNumber } from './config.js';
 import { colorsJson, colorLabelsJson } from './data.js';
 import * as state from './state.js';
 import { getUIText } from './ui.js';
-import { addRecord, loadHistory, computeStats } from './history.js';
+import { addRecord, loadHistory, computeStats, exportFileName, importHistory } from './history.js';
 
 // ===========================================
 // STROOP INTERFERENCE HELPERS
@@ -349,6 +349,54 @@ export function renderStats() {
   document.getElementById('statsCompleted').textContent = String(stats.completed);
   document.getElementById('statsAccuracy').textContent = stats.recentAccuracy === null ? '-' : `${stats.recentAccuracy}%`;
   document.getElementById('statsStreak').textContent = String(stats.streak);
+}
+
+function showHistoryMessage(text) {
+  document.getElementById('historyMessage').textContent = text;
+}
+
+/**
+ * Download the saved history as a JSON file
+ */
+export function exportHistory() {
+  const history = loadHistory();
+  if (history.length === 0) {
+    showHistoryMessage(getUIText('history_empty'));
+    return;
+  }
+  showHistoryMessage('');
+  const url = URL.createObjectURL(new Blob([JSON.stringify(history, null, 2)], { type: 'application/json' }));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = exportFileName();
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+/**
+ * Merge a chosen JSON file into the saved history
+ */
+export function importHistoryFile(file) {
+  if (!file) return;
+  const fail = () => showHistoryMessage(getUIText('history_import_error'));
+  if (file.size > 2000000) {
+    fail();
+    return;
+  }
+  const reader = new FileReader();
+  reader.onerror = fail;
+  reader.onload = () => {
+    const added = importHistory(String(reader.result));
+    if (added === null) {
+      fail();
+      return;
+    }
+    showHistoryMessage(getUIText('history_import_success').replace('{count}', String(added)));
+    renderStats();
+  };
+  reader.readAsText(file);
 }
 
 /**

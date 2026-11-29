@@ -98,3 +98,54 @@ export function computeStats(history, now = new Date()) {
 
   return { completed: history.length, recentAccuracy, streak };
 }
+
+// ===========================================
+// EXPORT / IMPORT
+// ===========================================
+
+/**
+ * File name for an exported history, e.g. colorfocus-history-2026-11-29.json (local date)
+ */
+export function exportFileName(now = new Date()) {
+  const pad = n => String(n).padStart(2, '0');
+  return `colorfocus-history-${now.getFullYear()}-${pad(now.getMonth() + 1)}-${pad(now.getDate())}.json`;
+}
+
+/**
+ * Read the text of an exported file. Returns the well-formed records in it,
+ * or null if it is not JSON, not a list, or has no usable record.
+ */
+export function parseImport(text) {
+  try {
+    const records = validateHistory(JSON.parse(text));
+    return records.length ? records : null;
+  } catch {
+    return null;
+  }
+}
+
+/**
+ * Add imported records to the existing history without losing anything:
+ * records already present (same date/time and seed) are skipped, the result
+ * is sorted oldest first and the cap still applies.
+ */
+export function mergeHistory(existing, imported) {
+  const key = r => `${r.date}|${r.seed}`;
+  const seen = new Set(existing.map(key));
+  const added = imported.filter(r => !seen.has(key(r)) && seen.add(key(r)));
+  const history = [...existing, ...added]
+    .sort((a, b) => a.date.localeCompare(b.date))
+    .slice(-HISTORY_CAP);
+  return { history, added: added.length };
+}
+
+/**
+ * Import an exported file's text into the saved history.
+ * Returns the number of new records, or null if the file is unusable or saving failed.
+ */
+export function importHistory(text, storage = globalThis.localStorage) {
+  const imported = parseImport(text);
+  if (!imported) return null;
+  const { history, added } = mergeHistory(loadHistory(storage), imported);
+  return saveHistory(history, storage) ? added : null;
+}

@@ -240,6 +240,12 @@
         <div class="label" data-i18n="stats_streak">Day streak</div>
       </div>
     </div>
+    <div class="stats-buttons">
+      <button class="secondary" id="exportHistoryBtn" data-i18n="history_export_btn">Export history</button>
+      <button class="secondary" id="importHistoryBtn" data-i18n="history_import_btn">Import history</button>
+      <input type="file" id="importHistoryFile" accept="application/json,.json" hidden>
+    </div>
+    <p class="stats-message" id="historyMessage" role="status"></p>
   </div>
 
   <!-- Donation QR Code Section -->

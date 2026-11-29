@@ -4,6 +4,7 @@ title: Local history and stats panel
 status: completed
 claimed_at: 2026-11-29T15:18:10Z
 route: B
+commit: 2cc47e4
 completed_at: 2026-11-29T15:21:40Z
 created_at: 2026-11-29T15:05:10Z
 user_request: UR-001

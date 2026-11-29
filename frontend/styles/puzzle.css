@@ -1024,7 +1024,20 @@ button.success:hover {
   color: var(--color-text-primary);
 }
 .stats-section .results-summary {
-  margin-bottom: 0;
+  margin-bottom: var(--space-lg);
+}
+.stats-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+.stats-message {
+  margin-top: var(--space-md);
+  font-size: 0.9375rem;
+  color: var(--color-text-primary);
+}
+.stats-message:empty {
+  display: none;
 }
 .donation-section {
   background: var(--color-bg-card);
