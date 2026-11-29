@@ -45,12 +45,14 @@ class Language(StrEnum):
     ENGLISH: English color names
     VIETNAMESE: Vietnamese color names (ASCII-friendly versions without diacritics)
     SPANISH: Spanish color names
+    JAPANESE: Japanese color names (kanji and katakana)
     """
 
     ZH_TW = "zh-TW"
     ENGLISH = "english"
     VIETNAMESE = "vietnamese"
     SPANISH = "spanish"
+    JAPANESE = "japanese"
 
 
 def _load_labels_from_json() -> Dict[ColorToken, Dict[Language, str]]:

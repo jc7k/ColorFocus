@@ -22,7 +22,7 @@ export const COLOR_SUBSETS = {
 };
 
 // Valid language values for input validation
-export const VALID_LANGUAGES = ['zh-TW', 'english', 'spanish', 'vietnamese'];
+export const VALID_LANGUAGES = ['zh-TW', 'english', 'spanish', 'vietnamese', 'japanese'];
 
 // Valid grid sizes (1-8)
 export const VALID_GRID_SIZES = [1, 2, 3, 4, 5, 6, 7, 8];

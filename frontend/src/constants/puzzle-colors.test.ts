@@ -40,13 +40,14 @@ const EXPECTED_COLOR_SUBSETS = {
   8: EXPECTED_ALL_COLOR_TOKENS,
 };
 
-const EXPECTED_VALID_LANGUAGES = ['zh-TW', 'english', 'spanish', 'vietnamese'];
+const EXPECTED_VALID_LANGUAGES = ['zh-TW', 'english', 'spanish', 'vietnamese', 'japanese'];
 
 const EXPECTED_WIDTH_MULTIPLIERS = {
   'zh-TW': 1.15,
   'vietnamese': 2.4,
   'english': 3.6,
   'spanish': 4.8,
+  'japanese': 4.6,
 };
 
 describe('Frontend Color Handling - Accessible Color Palette', () => {
@@ -128,8 +129,8 @@ describe('Frontend Color Handling - Accessible Color Palette', () => {
       expect(EXPECTED_VALID_LANGUAGES).not.toContain('chinese');
     });
 
-    it('should have exactly 4 supported languages', () => {
-      expect(EXPECTED_VALID_LANGUAGES).toHaveLength(4);
+    it('should have exactly 5 supported languages', () => {
+      expect(EXPECTED_VALID_LANGUAGES).toHaveLength(5);
     });
 
     it('should match language keys in color_labels.json', () => {

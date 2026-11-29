@@ -125,7 +125,7 @@ ColorFocus/
 
 The `/shared/` directory contains JSON files that serve as the single source of truth:
 - `colors.json` — 8 color tokens (BLACK, BROWN, PURPLE, BLUE, GRAY, PINK, ORANGE, YELLOW) with hex values
-- `color_labels.json` — Multi-language labels (Chinese, English, Spanish, Vietnamese)
+- `color_labels.json` — Multi-language labels (Chinese, English, Spanish, Vietnamese, Japanese — Japanese not yet native-speaker reviewed)
 - `ui_text.json` — Full UI localization strings
 
 These are consumed by:
@@ -201,6 +201,7 @@ Font sizing uses multipliers based on longest word per language:
 - Vietnamese: 2.6 (3-5 characters)
 - English: 4.2 (PURPLE/ORANGE/YELLOW = 6 chars)
 - Spanish: 4.2 (AMARILLO = 8 chars)
+- Japanese: 4.6 (オレンジ = 4 full-width chars). The workbook prints Japanese sections in Noto Sans CJK JP.
 
 Formula: `fontSize = (cellWidth * 0.8) / languageMultiplier`
 

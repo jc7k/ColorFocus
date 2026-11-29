@@ -3,618 +3,728 @@
     "zh-TW": "ColorFocus Stroop 拼圖",
     "english": "ColorFocus Stroop Puzzle",
     "spanish": "ColorFocus Rompecabezas Stroop",
-    "vietnamese": "ColorFocus - Tro choi Stroop"
+    "vietnamese": "ColorFocus - Tro choi Stroop",
+    "japanese": "ColorFocus ストループパズル"
   },
   "subtitle": {
     "zh-TW": "數一數墨水顏色，不要看文字含義！",
     "english": "Count the INK colors, not the word meanings!",
     "spanish": "Cuenta los colores de TINTA, no el significado de las palabras!",
-    "vietnamese": "Dem mau MUC, khong phai nghia cua tu!"
+    "vietnamese": "Dem mau MUC, khong phai nghia cua tu!",
+    "japanese": "文字の意味ではなく、インクの色を数えましょう！"
   },
   "task_label": {
     "zh-TW": "任務：",
     "english": "Task:",
     "spanish": "Tarea:",
-    "vietnamese": "Nhiem vu:"
+    "vietnamese": "Nhiem vu:",
+    "japanese": "課題："
   },
   "task_instruction": {
     "zh-TW": "數一數每種墨水顏色有多少個單元格。{language_descriptor}顯示的是顏色名稱，但您必須數的是顯示它的實際墨水顏色。提示：點擊方塊來選擇它們，然後在「輸入答案」區域點擊顏色方塊來自動填入已選擇的數量。使用「清除選擇」按鈕來取消所有選擇。",
     "english": "Count how many cells are printed in each INK color. The {language_descriptor} shows a color name, but you must count the actual ink color used to display it. Tip: Click tiles to select them, then click the color swatch in Enter Your Answers to auto-fill the count. Use Clear Selections to deselect all.",
     "spanish": "Cuenta cuantas celdas estan impresas en cada color de TINTA. La {language_descriptor} muestra un nombre de color, pero debes contar el color de tinta real usado para mostrarlo. Consejo: Haz clic en las celdas para seleccionarlas, luego haz clic en el cuadro de color en Ingrese Sus Respuestas para autocompletar el conteo. Usa Borrar Selecciones para deseleccionar todo.",
-    "vietnamese": "Dem so o duoc in bang moi mau MUC. {language_descriptor} hien thi ten mau, nhung ban phai dem mau muc thuc te duoc su dung de hien thi no. Meo: Nhan vao cac o de chon chung, sau do nhan vao o mau trong Nhap cau tra loi de tu dong dien so luong. Su dung Xoa lua chon de bo chon tat ca."
+    "vietnamese": "Dem so o duoc in bang moi mau MUC. {language_descriptor} hien thi ten mau, nhung ban phai dem mau muc thuc te duoc su dung de hien thi no. Meo: Nhan vao cac o de chon chung, sau do nhan vao o mau trong Nhap cau tra loi de tu dong dien so luong. Su dung Xoa lua chon de bo chon tat ca.",
+    "japanese": "それぞれのインクの色で表示されているマスの数を数えてください。{language_descriptor}は色の名前を表していますが、数えるのは実際に表示されているインクの色です。ヒント：マスをクリックして選び、「答えを入力」の色見本をクリックすると、選んだ数が自動で入力されます。「選択を解除」ですべての選択を解除できます。"
   },
   "language_label": {
     "zh-TW": "語言：",
     "english": "Language:",
     "spanish": "Idioma:",
-    "vietnamese": "Ngon ngu:"
+    "vietnamese": "Ngon ngu:",
+    "japanese": "言語："
   },
   "grid_label": {
     "zh-TW": "網格：",
     "english": "Grid:",
     "spanish": "Cuadricula:",
-    "vietnamese": "Luoi:"
+    "vietnamese": "Luoi:",
+    "japanese": "グリッド："
   },
   "colors_label": {
     "zh-TW": "顏色：",
     "english": "Colors:",
     "spanish": "Colores:",
-    "vietnamese": "Mau sac:"
+    "vietnamese": "Mau sac:",
+    "japanese": "色："
   },
   "seed_label": {
     "zh-TW": "種子：",
     "english": "Seed:",
     "spanish": "Semilla:",
-    "vietnamese": "Hat giong:"
+    "vietnamese": "Hat giong:",
+    "japanese": "シード："
   },
   "match_label": {
     "zh-TW": "匹配率：",
     "english": "Match %:",
     "spanish": "Coincidencia %:",
-    "vietnamese": "Ty le khop:"
+    "vietnamese": "Ty le khop:",
+    "japanese": "一致率："
   },
   "generate_btn": {
     "zh-TW": "生成",
     "english": "Generate",
     "spanish": "Generar",
-    "vietnamese": "Tao"
+    "vietnamese": "Tao",
+    "japanese": "作成"
   },
   "random_btn": {
     "zh-TW": "隨機",
     "english": "Random",
     "spanish": "Aleatorio",
-    "vietnamese": "Ngau nhien"
+    "vietnamese": "Ngau nhien",
+    "japanese": "ランダム"
   },
   "enter_answers_header": {
     "zh-TW": "輸入您的答案",
     "english": "Enter Your Answers",
     "spanish": "Ingrese Sus Respuestas",
-    "vietnamese": "Nhap cau tra loi cua ban"
+    "vietnamese": "Nhap cau tra loi cua ban",
+    "japanese": "答えを入力"
   },
   "check_btn": {
     "zh-TW": "檢查答案",
     "english": "Check Answers",
     "spanish": "Verificar Respuestas",
-    "vietnamese": "Kiem tra"
+    "vietnamese": "Kiem tra",
+    "japanese": "答え合わせ"
   },
   "clear_btn": {
     "zh-TW": "清除",
     "english": "Clear",
     "spanish": "Borrar",
-    "vietnamese": "Xoa"
+    "vietnamese": "Xoa",
+    "japanese": "クリア"
   },
   "results_header": {
     "zh-TW": "結果",
     "english": "Results",
     "spanish": "Resultados",
-    "vietnamese": "Ket qua"
+    "vietnamese": "Ket qua",
+    "japanese": "結果"
   },
   "answer_key_header": {
     "zh-TW": "答案",
     "english": "Answer Key",
     "spanish": "Clave de Respuestas",
-    "vietnamese": "Dap an"
+    "vietnamese": "Dap an",
+    "japanese": "正解"
   },
   "reveal_btn": {
     "zh-TW": "顯示",
     "english": "Reveal",
     "spanish": "Revelar",
-    "vietnamese": "Hien"
+    "vietnamese": "Hien",
+    "japanese": "表示"
   },
   "hide_btn": {
     "zh-TW": "隱藏",
     "english": "Hide",
     "spanish": "Ocultar",
-    "vietnamese": "An"
+    "vietnamese": "An",
+    "japanese": "隠す"
   },
   "reveal_warning": {
     "zh-TW": "顯示答案將結束當前嘗試。請先檢查您的答案！",
     "english": "Revealing the answer key will end your current attempt. Check your answers first!",
     "spanish": "Revelar la clave de respuestas terminara tu intento actual. Verifica tus respuestas primero!",
-    "vietnamese": "Hien dap an se ket thuc lan thu hien tai. Hay kiem tra cau tra loi cua ban truoc!"
+    "vietnamese": "Hien dap an se ket thuc lan thu hien tai. Hay kiem tra cau tra loi cua ban truoc!",
+    "japanese": "正解を表示すると、今回の挑戦は終了します。先に答え合わせをしてください！"
   },
   "metadata_seed": {
     "zh-TW": "種子：",
     "english": "Seed:",
     "spanish": "Semilla:",
-    "vietnamese": "Hat giong:"
+    "vietnamese": "Hat giong:",
+    "japanese": "シード："
   },
   "metadata_colors": {
     "zh-TW": "顏色：",
     "english": "Colors:",
     "spanish": "Colores:",
-    "vietnamese": "Mau sac:"
+    "vietnamese": "Mau sac:",
+    "japanese": "色："
   },
   "metadata_grid": {
     "zh-TW": "網格：",
     "english": "Grid:",
     "spanish": "Cuadricula:",
-    "vietnamese": "Luoi:"
+    "vietnamese": "Luoi:",
+    "japanese": "グリッド："
   },
   "metadata_congruent": {
     "zh-TW": "一致：",
     "english": "Congruent:",
     "spanish": "Congruente:",
-    "vietnamese": "Trung khop:"
+    "vietnamese": "Trung khop:",
+    "japanese": "一致："
   },
   "result_perfect": {
     "zh-TW": "滿分！您正確地數出了所有墨水顏色，儘管有Stroop干擾。",
     "english": "Perfect score! You correctly counted all the ink colors despite the Stroop interference.",
     "spanish": "Puntuacion perfecta! Contaste correctamente todos los colores de tinta a pesar de la interferencia Stroop.",
-    "vietnamese": "Diem tuyet doi! Ban da dem dung tat ca mau muc bat chap hieu ung Stroop."
+    "vietnamese": "Diem tuyet doi! Ban da dem dung tat ca mau muc bat chap hieu ung Stroop.",
+    "japanese": "満点です！ストループ干渉に負けず、すべてのインクの色を正しく数えられました。"
   },
   "result_good": {
     "zh-TW": "做得好！您答對了{correct}種顏色，共{total}種。Stroop效應使它變得棘手！",
     "english": "Great job! You got {correct} out of {total} colors correct. The Stroop effect made it tricky!",
     "spanish": "Buen trabajo! Acertaste {correct} de {total} colores. El efecto Stroop lo hizo dificil!",
-    "vietnamese": "Tuyet voi! Ban da dung {correct} trong {total} mau. Hieu ung Stroop lam no kho khan!"
+    "vietnamese": "Tuyet voi! Ban da dung {correct} trong {total} mau. Hieu ung Stroop lam no kho khan!",
+    "japanese": "よくできました！{total}色中{correct}色が正解です。ストループ効果で難しかったですね！"
   },
   "result_needs_work": {
     "zh-TW": "您答對了{correct}種顏色，共{total}種。記住：數墨水顏色，不是文字含義！",
     "english": "You got {correct} out of {total} colors correct. Remember: count the INK color, not the word meaning!",
     "spanish": "Acertaste {correct} de {total} colores. Recuerda: cuenta el color de TINTA, no el significado de la palabra!",
-    "vietnamese": "Ban da dung {correct} trong {total} mau. Nho rang: dem mau MUC, khong phai nghia cua tu!"
+    "vietnamese": "Ban da dung {correct} trong {total} mau. Nho rang: dem mau MUC, khong phai nghia cua tu!",
+    "japanese": "{total}色中{correct}色が正解です。文字の意味ではなく、インクの色を数えることを忘れずに！"
   },
   "result_colors_correct": {
     "zh-TW": "正確顏色數",
     "english": "Colors Correct",
     "spanish": "Colores Correctos",
-    "vietnamese": "Mau dung"
+    "vietnamese": "Mau dung",
+    "japanese": "正解した色"
   },
   "result_accuracy": {
     "zh-TW": "準確率",
     "english": "Accuracy",
     "spanish": "Precision",
-    "vietnamese": "Do chinh xac"
+    "vietnamese": "Do chinh xac",
+    "japanese": "正答率"
   },
   "result_total_off": {
     "zh-TW": "總偏差",
     "english": "Total Off By",
     "spanish": "Diferencia Total",
-    "vietnamese": "Tong sai lech"
+    "vietnamese": "Tong sai lech",
+    "japanese": "ずれの合計"
   },
   "language_descriptor_zh-TW": {
     "zh-TW": "中文字符",
     "english": "Chinese character",
     "spanish": "caracter chino",
-    "vietnamese": "ky tu Trung Quoc"
+    "vietnamese": "ky tu Trung Quoc",
+    "japanese": "中国語の文字"
   },
   "language_descriptor_english": {
     "zh-TW": "英語單詞",
     "english": "English word",
     "spanish": "palabra en ingles",
-    "vietnamese": "tu tieng Anh"
+    "vietnamese": "tu tieng Anh",
+    "japanese": "英語の単語"
   },
   "language_descriptor_vietnamese": {
     "zh-TW": "越南語單詞",
     "english": "Vietnamese word",
     "spanish": "palabra en vietnamita",
-    "vietnamese": "tu tieng Viet"
+    "vietnamese": "tu tieng Viet",
+    "japanese": "ベトナム語の単語"
   },
   "language_descriptor_spanish": {
     "zh-TW": "西班牙語單詞",
     "english": "Spanish word",
     "spanish": "palabra en espanol",
-    "vietnamese": "tu tieng Tay Ban Nha"
+    "vietnamese": "tu tieng Tay Ban Nha",
+    "japanese": "スペイン語の単語"
+  },
+  "language_descriptor_japanese": {
+    "zh-TW": "日語單詞",
+    "english": "Japanese word",
+    "spanish": "palabra en japones",
+    "vietnamese": "tu tieng Nhat",
+    "japanese": "日本語の単語"
   },
   "difficulty_label": {
     "zh-TW": "難度：",
     "english": "Difficulty:",
     "spanish": "Dificultad:",
-    "vietnamese": "Do kho:"
+    "vietnamese": "Do kho:",
+    "japanese": "難易度："
   },
   "difficulty_easy": {
     "zh-TW": "簡單",
     "english": "Easy",
     "spanish": "Facil",
-    "vietnamese": "De"
+    "vietnamese": "De",
+    "japanese": "やさしい"
   },
   "difficulty_medium": {
     "zh-TW": "中等",
     "english": "Medium",
     "spanish": "Medio",
-    "vietnamese": "Trung binh"
+    "vietnamese": "Trung binh",
+    "japanese": "ふつう"
   },
   "difficulty_hard": {
     "zh-TW": "困難",
     "english": "Hard",
     "spanish": "Dificil",
-    "vietnamese": "Kho"
+    "vietnamese": "Kho",
+    "japanese": "むずかしい"
   },
   "difficulty_expert": {
     "zh-TW": "專家",
     "english": "Expert",
     "spanish": "Experto",
-    "vietnamese": "Chuyen gia"
+    "vietnamese": "Chuyen gia",
+    "japanese": "上級"
   },
   "spacing_label": {
     "zh-TW": "間距：",
     "english": "Spacing:",
     "spanish": "Espaciado:",
-    "vietnamese": "Khoang cach:"
+    "vietnamese": "Khoang cach:",
+    "japanese": "間隔："
   },
   "spacing_compact": {
     "zh-TW": "緊湊",
     "english": "Compact",
     "spanish": "Compacto",
-    "vietnamese": "Thu gon"
+    "vietnamese": "Thu gon",
+    "japanese": "せまい"
   },
   "spacing_normal": {
     "zh-TW": "正常",
     "english": "Normal",
     "spanish": "Normal",
-    "vietnamese": "Binh thuong"
+    "vietnamese": "Binh thuong",
+    "japanese": "標準"
   },
   "spacing_relaxed": {
     "zh-TW": "寬鬆",
     "english": "Relaxed",
     "spanish": "Relajado",
-    "vietnamese": "Thoai mai"
+    "vietnamese": "Thoai mai",
+    "japanese": "ゆったり"
   },
   "spacing_spacious": {
     "zh-TW": "寬敞",
     "english": "Spacious",
     "spanish": "Espacioso",
-    "vietnamese": "Rong rai"
+    "vietnamese": "Rong rai",
+    "japanese": "広い"
   },
   "support_link_text": {
     "zh-TW": "支持這個項目",
     "english": "Support this project",
     "spanish": "Apoya este proyecto",
-    "vietnamese": "Ung ho du an nay"
+    "vietnamese": "Ung ho du an nay",
+    "japanese": "このプロジェクトを応援する"
   },
   "qr_code_label": {
     "zh-TW": "掃描二維碼支持 ColorFocus",
     "english": "Scan to support ColorFocus",
     "spanish": "Escanea para apoyar ColorFocus",
-    "vietnamese": "Quet de ung ho ColorFocus"
+    "vietnamese": "Quet de ung ho ColorFocus",
+    "japanese": "スキャンしてColorFocusを応援"
   },
   "clear_selections_btn": {
     "zh-TW": "清除選擇",
     "english": "Clear Selections",
     "spanish": "Borrar Selecciones",
-    "vietnamese": "Xoa lua chon"
+    "vietnamese": "Xoa lua chon",
+    "japanese": "選択を解除"
   },
   "sound_toggle_label": {
     "zh-TW": "選擇音效",
     "english": "Selection Sound",
     "spanish": "Sonido de Seleccion",
-    "vietnamese": "Am thanh chon"
+    "vietnamese": "Am thanh chon",
+    "japanese": "選択音"
   },
   "signin_btn": {
     "zh-TW": "使用 Google 登入",
     "english": "Sign in with Google",
     "spanish": "Iniciar sesion con Google",
-    "vietnamese": "Dang nhap bang Google"
+    "vietnamese": "Dang nhap bang Google",
+    "japanese": "Googleでログイン"
   },
   "signout_btn": {
     "zh-TW": "登出",
     "english": "Sign out",
     "spanish": "Cerrar sesion",
-    "vietnamese": "Dang xuat"
+    "vietnamese": "Dang xuat",
+    "japanese": "ログアウト"
   },
   "auth_error_signin": {
     "zh-TW": "登入失敗，請稍後再試",
     "english": "Sign in failed. Please try again.",
     "spanish": "Error al iniciar sesion. Intentelo de nuevo.",
-    "vietnamese": "Dang nhap that bai. Vui long thu lai."
+    "vietnamese": "Dang nhap that bai. Vui long thu lai.",
+    "japanese": "ログインできませんでした。もう一度お試しください。"
   },
   "auth_error_signout": {
     "zh-TW": "登出失敗，請稍後再試",
     "english": "Sign out failed. Please try again.",
     "spanish": "Error al cerrar sesion. Intentelo de nuevo.",
-    "vietnamese": "Dang xuat that bai. Vui long thu lai."
+    "vietnamese": "Dang xuat that bai. Vui long thu lai.",
+    "japanese": "ログアウトできませんでした。もう一度お試しください。"
   },
   "settings_title": {
     "zh-TW": "設定",
     "english": "Settings",
     "spanish": "Configuracion",
-    "vietnamese": "Cai dat"
+    "vietnamese": "Cai dat",
+    "japanese": "設定"
   },
   "settings_btn": {
     "zh-TW": "設定",
     "english": "Settings",
     "spanish": "Configuracion",
-    "vietnamese": "Cai dat"
+    "vietnamese": "Cai dat",
+    "japanese": "設定"
   },
   "about_btn": {
     "zh-TW": "關於",
     "english": "About",
     "spanish": "Acerca de",
-    "vietnamese": "Gioi thieu"
+    "vietnamese": "Gioi thieu",
+    "japanese": "アプリについて"
   },
   "about_title": {
     "zh-TW": "關於",
     "english": "About",
     "spanish": "Acerca de",
-    "vietnamese": "Gioi thieu"
+    "vietnamese": "Gioi thieu",
+    "japanese": "アプリについて"
   },
   "settings_display_section": {
     "zh-TW": "顯示",
     "english": "Display",
     "spanish": "Pantalla",
-    "vietnamese": "Hien thi"
+    "vietnamese": "Hien thi",
+    "japanese": "表示"
   },
   "settings_puzzle_section": {
     "zh-TW": "謎題",
     "english": "Puzzle",
     "spanish": "Rompecabezas",
-    "vietnamese": "Cau do"
+    "vietnamese": "Cau do",
+    "japanese": "パズル"
   },
   "settings_language": {
     "zh-TW": "語言",
     "english": "Language",
     "spanish": "Idioma",
-    "vietnamese": "Ngon ngu"
+    "vietnamese": "Ngon ngu",
+    "japanese": "言語"
   },
   "settings_spacing": {
     "zh-TW": "間距",
     "english": "Spacing",
     "spanish": "Espaciado",
-    "vietnamese": "Khoang cach"
+    "vietnamese": "Khoang cach",
+    "japanese": "間隔"
   },
   "settings_sound": {
     "zh-TW": "選擇音效",
     "english": "Selection Sound",
     "spanish": "Sonido de seleccion",
-    "vietnamese": "Am thanh chon"
+    "vietnamese": "Am thanh chon",
+    "japanese": "選択音"
   },
   "settings_difficulty": {
     "zh-TW": "難度",
     "english": "Difficulty",
     "spanish": "Dificultad",
-    "vietnamese": "Do kho"
+    "vietnamese": "Do kho",
+    "japanese": "難易度"
   },
   "settings_grid_size": {
     "zh-TW": "網格大小",
     "english": "Grid Size",
     "spanish": "Tamano de cuadricula",
-    "vietnamese": "Kich thuoc luoi"
+    "vietnamese": "Kich thuoc luoi",
+    "japanese": "グリッドの大きさ"
   },
   "settings_colors": {
     "zh-TW": "顏色數量",
     "english": "Colors",
     "spanish": "Colores",
-    "vietnamese": "Mau sac"
+    "vietnamese": "Mau sac",
+    "japanese": "色の数"
   },
   "settings_match": {
     "zh-TW": "匹配率",
     "english": "Match %",
     "spanish": "Coincidencia %",
-    "vietnamese": "Ty le khop"
+    "vietnamese": "Ty le khop",
+    "japanese": "一致率"
   },
   "settings_seed": {
     "zh-TW": "種子",
     "english": "Seed",
     "spanish": "Semilla",
-    "vietnamese": "Hat giong"
+    "vietnamese": "Hat giong",
+    "japanese": "シード"
   },
   "about_tagline": {
     "zh-TW": "通過Stroop干擾謎題進行認知訓練",
     "english": "Cognitive training through Stroop interference puzzles",
     "spanish": "Entrenamiento cognitivo a traves de rompecabezas de interferencia Stroop",
-    "vietnamese": "Luyen tap nhan thuc qua cau do nhieu Stroop"
+    "vietnamese": "Luyen tap nhan thuc qua cau do nhieu Stroop",
+    "japanese": "ストループ干渉パズルで認知トレーニング"
   },
   "about_how_to_play_title": {
     "zh-TW": "如何遊玩",
     "english": "How to Play",
     "spanish": "Como Jugar",
-    "vietnamese": "Cach choi"
+    "vietnamese": "Cach choi",
+    "japanese": "遊び方"
   },
   "about_how_to_play_text": {
     "zh-TW": "數一數每種墨水顏色有多少個單元格。文字顯示的是顏色名稱，但您必須數的是顯示它的實際墨水顏色。提示：點擊方塊來選擇它們，然後在「輸入答案」區域點擊顏色方塊來自動填入已選擇的數量。使用「清除選擇」按鈕來取消所有選擇。",
     "english": "Count how many cells are printed in each INK color. The word shows a color name, but you must count the actual ink color used to display it. Tip: Click tiles to select them, then click the color swatch in Enter Your Answers to auto-fill the count. Use Clear Selections to deselect all.",
     "spanish": "Cuenta cuantas celdas estan impresas en cada color de TINTA. La palabra muestra un nombre de color, pero debes contar el color de tinta real usado para mostrarlo. Consejo: Haz clic en las celdas para seleccionarlas, luego haz clic en el cuadro de color en Ingrese Sus Respuestas para autocompletar el conteo. Usa Borrar Selecciones para deseleccionar todo.",
-    "vietnamese": "Dem so o duoc in bang moi mau MUC. Tu hien thi ten mau, nhung ban phai dem mau muc thuc te duoc su dung de hien thi no. Meo: Nhan vao cac o de chon chung, sau do nhan vao o mau trong Nhap cau tra loi de tu dong dien so luong. Su dung Xoa lua chon de bo chon tat ca."
+    "vietnamese": "Dem so o duoc in bang moi mau MUC. Tu hien thi ten mau, nhung ban phai dem mau muc thuc te duoc su dung de hien thi no. Meo: Nhan vao cac o de chon chung, sau do nhan vao o mau trong Nhap cau tra loi de tu dong dien so luong. Su dung Xoa lua chon de bo chon tat ca.",
+    "japanese": "それぞれのインクの色で表示されているマスの数を数えてください。文字は色の名前を表していますが、数えるのは実際に表示されているインクの色です。ヒント：マスをクリックして選び、「答えを入力」の色見本をクリックすると、選んだ数が自動で入力されます。「選択を解除」ですべての選択を解除できます。"
   },
   "about_what_title": {
     "zh-TW": "什麼是ColorFocus？",
     "english": "What is ColorFocus?",
     "spanish": "Que es ColorFocus?",
-    "vietnamese": "ColorFocus la gi?"
+    "vietnamese": "ColorFocus la gi?",
+    "japanese": "ColorFocusとは？"
   },
   "about_what_text": {
     "zh-TW": "ColorFocus利用Stroop效應鍛煉大腦。當您看到一個顏色詞用不同顏色的墨水印刷時，您的大腦必須解決閱讀文字和識別墨水顏色之間的衝突。這種認知挑戰有助於加強注意力和處理速度。",
     "english": "ColorFocus uses the Stroop effect to exercise your brain. When you see a color word printed in a different ink color, your brain must resolve the conflict between reading the word and identifying the ink color. This cognitive challenge helps strengthen attention and processing speed.",
     "spanish": "ColorFocus utiliza el efecto Stroop para ejercitar tu cerebro. Cuando ves una palabra de color impresa en un color de tinta diferente, tu cerebro debe resolver el conflicto entre leer la palabra e identificar el color de la tinta. Este desafio cognitivo ayuda a fortalecer la atencion y la velocidad de procesamiento.",
-    "vietnamese": "ColorFocus su dung hieu ung Stroop de tap luyen nao bo. Khi ban nhin thay mot tu chi mau duoc in bang mau muc khac, nao bo cua ban phai giai quyet xung dot giua viec doc tu va nhan dang mau muc. Thach thuc nhan thuc nay giup tang cuong su chu y va toc do xu ly."
+    "vietnamese": "ColorFocus su dung hieu ung Stroop de tap luyen nao bo. Khi ban nhin thay mot tu chi mau duoc in bang mau muc khac, nao bo cua ban phai giai quyet xung dot giua viec doc tu va nhan dang mau muc. Thach thuc nhan thuc nay giup tang cuong su chu y va toc do xu ly.",
+    "japanese": "ColorFocusはストループ効果を使って脳を鍛えます。色の名前が別の色のインクで書かれていると、脳は文字を読むこととインクの色を見分けることの食い違いを解決しなければなりません。この認知的な課題は、注意力と処理速度を高めるのに役立ちます。"
   },
   "about_story_title": {
     "zh-TW": "我們的故事",
     "english": "Our Story",
     "spanish": "Nuestra Historia",
-    "vietnamese": "Cau chuyen cua chung toi"
+    "vietnamese": "Cau chuyen cua chung toi",
+    "japanese": "私たちの物語"
   },
   "about_story_text": {
     "zh-TW": "這個應用程式的靈感來自我的母親，她在2025年感恩節前幾天遭受了輕微中風。初步康復後，她通過了所有醫院檢查，但我們想檢查是否有細微的認知變化。想起我大學「知覺與認知」課程中的Stroop測試，我創建了一個9x9的謎題，用彩色中文字（她的母語）來測試她的語言和知覺中心是否受到影響。\n\n她立即對兩個相鄰的顯示不一致紅色/綠色字符的方塊感到困難。在解釋了Stroop效應以及它如何檢測任務干擾後，她用這些謎題進行心理鍛煉。第二天，這種效應減弱了——很快就完全消失了。\n\n我創建這個應用程式，希望其他中風倖存者能夠識別類似的挑戰並像我媽媽一樣進行康復。即使您不是中風康復者，這也可以是一個有趣的認知練習。我很想聽聽您的故事——請聯繫我！",
     "english": "This app was inspired by my mother, who suffered a minor stroke days before Thanksgiving 2025. After initial recovery, she passed all hospital tests, but we wanted to check for subtle cognitive changes. Remembering the Stroop Test from my college Perception and Cognition course, I created a 9x9 puzzle with colored Chinese words (her native language) to test if her language and perception centers were affected.\n\nShe immediately had difficulty with two adjacent tiles showing incongruent red/green characters. After explaining the Stroop effect and how it detects task interference, she used the puzzles for mental exercise. The next day, the effect was reduced—and soon disappeared entirely.\n\nI built this app hoping other stroke survivors can identify similar challenges and rehabilitate the way my mom did. Even if you're not recovering from a stroke, this can be a fun cognitive exercise. I'd love to hear your story—please reach out!",
     "spanish": "Esta aplicacion fue inspirada por mi madre, quien sufrio un derrame cerebral menor dias antes del Dia de Accion de Gracias de 2025. Despues de la recuperacion inicial, paso todas las pruebas del hospital, pero queriamos verificar cambios cognitivos sutiles. Recordando la Prueba Stroop de mi curso universitario de Percepcion y Cognicion, cree un rompecabezas de 9x9 con palabras chinas de colores (su idioma nativo) para probar si sus centros de lenguaje y percepcion estaban afectados.\n\nInmediatamente tuvo dificultad con dos fichas adyacentes que mostraban caracteres rojos/verdes incongruentes. Despues de explicar el efecto Stroop y como detecta la interferencia de tareas, uso los rompecabezas para ejercicio mental. Al dia siguiente, el efecto se redujo—y pronto desaparecio por completo.\n\nConstrui esta aplicacion esperando que otros sobrevivientes de derrames cerebrales puedan identificar desafios similares y rehabilitarse como lo hizo mi mama. Incluso si no te estas recuperando de un derrame, este puede ser un divertido ejercicio cognitivo. Me encantaria escuchar tu historia—por favor contactame!",
-    "vietnamese": "Ung dung nay duoc lay cam hung tu me toi, nguoi da bi dot quy nhe vai ngay truoc Le Ta On 2025. Sau khi phuc hoi ban dau, ba da vuot qua tat ca cac bai kiem tra cua benh vien, nhung chung toi muon kiem tra nhung thay doi nhan thuc tinh te. Nho lai Bai kiem tra Stroop tu khoa hoc Nhan thuc va Tri giac o dai hoc, toi da tao mot cau do 9x9 voi cac tu Trung Quoc mau (ngon ngu me de cua ba) de kiem tra xem cac trung tam ngon ngu va nhan thuc cua ba co bi anh huong khong.\n\nBa ngay lap tuc gap kho khan voi hai o ke nhau hien thi cac ky tu do/xanh khong tuong thich. Sau khi giai thich hieu ung Stroop va cach no phat hien nhieu nhiem vu, ba da su dung cac cau do de tap luyen tri nao. Ngay hom sau, hieu ung da giam—va som bien mat hoan toan.\n\nToi xay dung ung dung nay voi hy vong nhung nguoi song sot sau dot quy khac co the xac dinh nhung thach thuc tuong tu va phuc hoi nhu me toi da lam. Ngay ca khi ban khong phuc hoi sau dot quy, day co the la mot bai tap nhan thuc vui ve. Toi rat muon nghe cau chuyen cua ban—hay lien he voi toi!"
+    "vietnamese": "Ung dung nay duoc lay cam hung tu me toi, nguoi da bi dot quy nhe vai ngay truoc Le Ta On 2025. Sau khi phuc hoi ban dau, ba da vuot qua tat ca cac bai kiem tra cua benh vien, nhung chung toi muon kiem tra nhung thay doi nhan thuc tinh te. Nho lai Bai kiem tra Stroop tu khoa hoc Nhan thuc va Tri giac o dai hoc, toi da tao mot cau do 9x9 voi cac tu Trung Quoc mau (ngon ngu me de cua ba) de kiem tra xem cac trung tam ngon ngu va nhan thuc cua ba co bi anh huong khong.\n\nBa ngay lap tuc gap kho khan voi hai o ke nhau hien thi cac ky tu do/xanh khong tuong thich. Sau khi giai thich hieu ung Stroop va cach no phat hien nhieu nhiem vu, ba da su dung cac cau do de tap luyen tri nao. Ngay hom sau, hieu ung da giam—va som bien mat hoan toan.\n\nToi xay dung ung dung nay voi hy vong nhung nguoi song sot sau dot quy khac co the xac dinh nhung thach thuc tuong tu va phuc hoi nhu me toi da lam. Ngay ca khi ban khong phuc hoi sau dot quy, day co the la mot bai tap nhan thuc vui ve. Toi rat muon nghe cau chuyen cua ban—hay lien he voi toi!",
+    "japanese": "このアプリは、2025年の感謝祭の数日前に軽い脳卒中を起こした私の母がきっかけで生まれました。回復後、母は病院の検査にすべて合格しましたが、私たちはわずかな認知の変化がないか確かめたいと思いました。大学の「知覚と認知」の授業で学んだストループテストを思い出し、母の言語と知覚の働きに影響がないかを調べるため、色付きの中国語の文字（母の母語）で9x9のパズルを作りました。\n\n母はすぐに、隣り合った2つのマスで、意味と色が一致しない赤と緑の文字に苦戦しました。ストループ効果と、それが課題の干渉をどのように見つけるかを説明すると、母はこのパズルを頭の体操に使うようになりました。翌日にはその効果が弱まり、やがて完全に消えました。\n\nほかの脳卒中経験者の方々も同じような課題に気づき、母のようにリハビリができればと願って、このアプリを作りました。脳卒中から回復中でなくても、楽しい頭の体操になります。皆さんの体験をぜひお聞かせください。お気軽にご連絡ください！"
   },
   "about_support_link": {
     "zh-TW": "支持ColorFocus",
     "english": "Support ColorFocus",
     "spanish": "Apoya ColorFocus",
-    "vietnamese": "Ung ho ColorFocus"
+    "vietnamese": "Ung ho ColorFocus",
+    "japanese": "ColorFocusを応援する"
   },
   "identify_mistakes_btn": {
     "zh-TW": "識別錯誤",
     "english": "Identify Mistakes",
     "spanish": "Identificar Errores",
-    "vietnamese": "Xac dinh loi"
+    "vietnamese": "Xac dinh loi",
+    "japanese": "間違いを確認"
   },
   "identification_prompt": {
     "zh-TW": "選擇您認為是{color}的方塊",
     "english": "Select the tiles you thought were {color}",
     "spanish": "Selecciona las celdas que pensaste que eran {color}",
-    "vietnamese": "Chon cac o ban nghi la {color}"
+    "vietnamese": "Chon cac o ban nghi la {color}",
+    "japanese": "{color}だと思ったマスを選んでください"
   },
   "identification_done_btn": {
     "zh-TW": "完成",
     "english": "Done",
     "spanish": "Listo",
-    "vietnamese": "Xong"
+    "vietnamese": "Xong",
+    "japanese": "完了"
   },
   "identification_cancel_btn": {
     "zh-TW": "取消",
     "english": "Cancel",
     "spanish": "Cancelar",
-    "vietnamese": "Huy"
+    "vietnamese": "Huy",
+    "japanese": "キャンセル"
   },
   "identification_next_color": {
     "zh-TW": "下一個：{color}",
     "english": "Next: {color}",
     "spanish": "Siguiente: {color}",
-    "vietnamese": "Tiep theo: {color}"
+    "vietnamese": "Tiep theo: {color}",
+    "japanese": "次：{color}"
   },
   "summary_header": {
     "zh-TW": "錯誤分析摘要",
     "english": "Mistake Analysis Summary",
     "spanish": "Resumen de Analisis de Errores",
-    "vietnamese": "Tom tat phan tich loi"
+    "vietnamese": "Tom tat phan tich loi",
+    "japanese": "間違いの分析"
   },
   "summary_total_mistakes": {
     "zh-TW": "總錯誤數",
     "english": "Total Mistakes",
     "spanish": "Errores Totales",
-    "vietnamese": "Tong so loi"
+    "vietnamese": "Tong so loi",
+    "japanese": "間違いの合計"
   },
   "summary_stroop_influenced": {
     "zh-TW": "Stroop干擾",
     "english": "Stroop-Influenced",
     "spanish": "Influenciado por Stroop",
-    "vietnamese": "Anh huong Stroop"
+    "vietnamese": "Anh huong Stroop",
+    "japanese": "ストループの影響"
   },
   "summary_non_stroop": {
     "zh-TW": "其他錯誤",
     "english": "Other Mistakes",
     "spanish": "Otros Errores",
-    "vietnamese": "Loi khac"
+    "vietnamese": "Loi khac",
+    "japanese": "その他の間違い"
   },
   "legend_correct": {
     "zh-TW": "正確識別",
     "english": "Correctly identified",
     "spanish": "Identificado correctamente",
-    "vietnamese": "Xac dinh dung"
+    "vietnamese": "Xac dinh dung",
+    "japanese": "正しく選べた"
   },
   "legend_incorrect": {
     "zh-TW": "錯誤識別",
     "english": "Incorrectly identified",
     "spanish": "Identificado incorrectamente",
-    "vietnamese": "Xac dinh sai"
+    "vietnamese": "Xac dinh sai",
+    "japanese": "間違って選んだ"
   },
   "legend_stroop": {
     "zh-TW": "可能受Stroop干擾",
     "english": "Stroop interference likely",
     "spanish": "Probable interferencia Stroop",
-    "vietnamese": "Co the bi nhieu Stroop"
+    "vietnamese": "Co the bi nhieu Stroop",
+    "japanese": "ストループ干渉の可能性"
   },
   "legend_header": {
     "zh-TW": "圖例",
     "english": "Legend",
     "spanish": "Leyenda",
-    "vietnamese": "Chu thich"
+    "vietnamese": "Chu thich",
+    "japanese": "凡例"
   },
   "stroop_warning_title": {
     "zh-TW": "Stroop干擾偵測",
     "english": "Stroop Interference Detected",
     "spanish": "Interferencia Stroop Detectada",
-    "vietnamese": "Phat hien nhieu Stroop"
+    "vietnamese": "Phat hien nhieu Stroop",
+    "japanese": "ストループ干渉が見つかりました"
   },
   "stroop_warning_message": {
     "zh-TW": "{count}個方塊可能分配錯誤。顯示「{word}」的方塊實際上是用{actual}墨水印刷的。這就是Stroop效應！",
     "english": "{count} tile(s) may be incorrectly assigned. The tile showing '{word}' is actually printed in {actual} ink. This is the Stroop effect!",
     "spanish": "{count} casilla(s) pueden estar mal asignadas. La casilla que muestra '{word}' esta impresa en tinta {actual}. Este es el efecto Stroop!",
-    "vietnamese": "{count} o co the duoc gan sai. O hien thi '{word}' thuc te duoc in bang muc {actual}. Day la hieu ung Stroop!"
+    "vietnamese": "{count} o co the duoc gan sai. O hien thi '{word}' thuc te duoc in bang muc {actual}. Day la hieu ung Stroop!",
+    "japanese": "{count}個のマスの割り当てが間違っているかもしれません。「{word}」と表示されたマスは、実際には{actual}のインクで書かれています。これがストループ効果です！"
   },
   "tiles_remaining": {
     "zh-TW": "請先分配所有方塊。還剩{count}個方塊。",
     "english": "Please assign all tiles first. {count} tile(s) remaining.",
     "spanish": "Por favor asigna todas las casillas primero. Quedan {count} casilla(s).",
-    "vietnamese": "Vui long gan tat ca cac o truoc. Con lai {count} o."
+    "vietnamese": "Vui long gan tat ca cac o truoc. Con lai {count} o.",
+    "japanese": "先にすべてのマスを割り当ててください。残りは{count}個です。"
   },
   "assignment_incomplete_title": {
     "zh-TW": "分配未完成",
     "english": "Assignment Incomplete",
     "spanish": "Asignacion Incompleta",
-    "vietnamese": "Phan cong chua hoan thanh"
+    "vietnamese": "Phan cong chua hoan thanh",
+    "japanese": "割り当てが終わっていません"
   },
   "dismiss_warning_btn": {
     "zh-TW": "知道了",
     "english": "Got it",
     "spanish": "Entendido",
-    "vietnamese": "Da hieu"
+    "vietnamese": "Da hieu",
+    "japanese": "わかりました"
   },
   "guidance_education_header": {
     "zh-TW": "了解Stroop效應",
     "english": "Understanding the Stroop Effect",
     "spanish": "Entendiendo el Efecto Stroop",
-    "vietnamese": "Hieu ve Hieu ung Stroop"
+    "vietnamese": "Hieu ve Hieu ung Stroop",
+    "japanese": "ストループ効果について"
   },
   "guidance_education_text": {
     "zh-TW": "當您看到一個顏色詞用不同顏色的墨水印刷時，您的大腦必須同時處理兩個相互衝突的信息：文字的含義和墨水的顏色。這種衝突被稱為Stroop干擾，它發生是因為閱讀是自動的——需要額外的精神努力來忽略文字並專注於墨水顏色。",
     "english": "When you see a color word printed in a different ink color, your brain must process two conflicting pieces of information at once: the meaning of the word and the color of the ink. This conflict is called Stroop interference, and it happens because reading is automatic—it takes extra mental effort to ignore the word and focus on the ink color.",
     "spanish": "Cuando ves una palabra de color impresa en un color de tinta diferente, tu cerebro debe procesar dos piezas de informacion contradictorias a la vez: el significado de la palabra y el color de la tinta. Este conflicto se llama interferencia Stroop, y ocurre porque la lectura es automatica—requiere un esfuerzo mental adicional ignorar la palabra y enfocarse en el color de la tinta.",
-    "vietnamese": "Khi ban nhin thay mot tu chi mau duoc in bang mau muc khac, nao cua ban phai xu ly dong thoi hai thong tin mau thuan: nghia cua tu va mau cua muc. Xung dot nay duoc goi la nhieu Stroop, va no xay ra vi doc la tu dong—can no luc tinh than them de bo qua tu va tap trung vao mau muc."
+    "vietnamese": "Khi ban nhin thay mot tu chi mau duoc in bang mau muc khac, nao cua ban phai xu ly dong thoi hai thong tin mau thuan: nghia cua tu va mau cua muc. Xung dot nay duoc goi la nhieu Stroop, va no xay ra vi doc la tu dong—can no luc tinh than them de bo qua tu va tap trung vao mau muc.",
+    "japanese": "色の名前が別の色のインクで書かれていると、脳は文字の意味とインクの色という、食い違う2つの情報を同時に処理しなければなりません。この食い違いはストループ干渉と呼ばれます。読むことは自動的に起こるため、文字を無視してインクの色に集中するには、余分な頭の力が必要になるのです。"
   },
   "guidance_pattern_header": {
     "zh-TW": "您的結果顯示",
     "english": "What Your Results Suggest",
     "spanish": "Lo Que Sugieren Tus Resultados",
-    "vietnamese": "Ket qua cua ban cho thay"
+    "vietnamese": "Ket qua cua ban cho thay",
+    "japanese": "結果からわかること"
   },
   "guidance_pattern_high_stroop": {
     "zh-TW": "您的大部分錯誤都受到了Stroop效應的影響。這意味著文字含義強烈干擾了您識別墨水顏色的能力。這是完全正常的——事實上，這正是這個練習旨在幫助訓練的！",
     "english": "Most of your mistakes were influenced by the Stroop effect. This means the word meanings strongly interfered with your ability to identify the ink colors. This is completely normal—in fact, this is exactly what this exercise is designed to help train!",
     "spanish": "La mayoria de tus errores fueron influenciados por el efecto Stroop. Esto significa que los significados de las palabras interfirieron fuertemente con tu capacidad de identificar los colores de tinta. Esto es completamente normal—de hecho, esto es exactamente lo que este ejercicio esta disenado para ayudar a entrenar!",
-    "vietnamese": "Phan lon loi cua ban bi anh huong boi hieu ung Stroop. Dieu nay co nghia la nghia cua tu da can tro manh kha nang nhan dang mau muc cua ban. Day la hoan toan binh thuong—thuc te, day chinh la dieu bai tap nay duoc thiet ke de giup luyen tap!"
+    "vietnamese": "Phan lon loi cua ban bi anh huong boi hieu ung Stroop. Dieu nay co nghia la nghia cua tu da can tro manh kha nang nhan dang mau muc cua ban. Day la hoan toan binh thuong—thuc te, day chinh la dieu bai tap nay duoc thiet ke de giup luyen tap!",
+    "japanese": "間違いのほとんどはストループ効果の影響を受けていました。つまり、文字の意味がインクの色を見分ける力を強く妨げていたということです。これはまったく普通のことです。実は、この練習はまさにその力を鍛えるために作られています！"
   },
   "guidance_pattern_moderate_stroop": {
     "zh-TW": "您的一些錯誤受到了Stroop效應的影響，但不是全部。您的大腦在處理干擾方面已經有了一定的能力，但還有進步的空間。",
     "english": "Some of your mistakes were influenced by the Stroop effect, but not all. Your brain is already showing some ability to handle the interference, but there is room for improvement.",
     "spanish": "Algunos de tus errores fueron influenciados por el efecto Stroop, pero no todos. Tu cerebro ya muestra cierta capacidad para manejar la interferencia, pero hay espacio para mejorar.",
-    "vietnamese": "Mot so loi cua ban bi anh huong boi hieu ung Stroop, nhung khong phai tat ca. Nao cua ban da cho thay mot so kha nang xu ly nhieu, nhung van con cho de cai thien."
+    "vietnamese": "Mot so loi cua ban bi anh huong boi hieu ung Stroop, nhung khong phai tat ca. Nao cua ban da cho thay mot so kha nang xu ly nhieu, nhung van con cho de cai thien.",
+    "japanese": "間違いの一部はストループ効果の影響を受けていましたが、すべてではありません。脳はすでに干渉にある程度対処できていますが、まだ伸びしろがあります。"
   },
   "guidance_pattern_mixed_errors": {
     "zh-TW": "您的錯誤混合了不同類型。有些可能是由Stroop效應引起的，有些可能是因為計數或其他因素。專注於慢慢來，仔細數每種墨水顏色。",
     "english": "Your errors were a mix of different types. Some may have been caused by the Stroop effect, and some may be due to counting or other factors. Focus on taking your time and carefully counting each ink color.",
     "spanish": "Tus errores fueron una mezcla de diferentes tipos. Algunos pueden haber sido causados por el efecto Stroop, y algunos pueden deberse al conteo u otros factores. Concentrate en tomarte tu tiempo y contar cuidadosamente cada color de tinta.",
-    "vietnamese": "Cac loi cua ban la su ket hop cua cac loai khac nhau. Mot so co the do hieu ung Stroop gay ra, va mot so co the do dem hoac cac yeu to khac. Hay tap trung vao viec danh thoi gian va dem can than tung mau muc."
+    "vietnamese": "Cac loi cua ban la su ket hop cua cac loai khac nhau. Mot so co the do hieu ung Stroop gay ra, va mot so co the do dem hoac cac yeu to khac. Hay tap trung vao viec danh thoi gian va dem can than tung mau muc.",
+    "japanese": "間違いにはいろいろな種類が混ざっていました。ストループ効果によるものもあれば、数え間違いなどほかの理由によるものもあるかもしれません。時間をかけて、インクの色を一つずつ丁寧に数えましょう。"
   },
   "guidance_pattern_non_stroop": {
     "zh-TW": "您的錯誤似乎不是由Stroop干擾引起的。它們可能是簡單的計數錯誤或遺漏。試著更仔細地追蹤您計數的每個方塊。",
     "english": "Your errors don't appear to be caused by Stroop interference. They may be simple counting mistakes or oversights. Try tracking each tile you count more carefully.",
     "spanish": "Tus errores no parecen ser causados por la interferencia Stroop. Pueden ser simples errores de conteo u omisiones. Intenta hacer un seguimiento mas cuidadoso de cada casilla que cuentas.",
-    "vietnamese": "Cac loi cua ban khong co ve la do nhieu Stroop gay ra. Chung co the la loi dem don gian hoac su so suat. Hay thu theo doi can than hon moi o ban dem."
+    "vietnamese": "Cac loi cua ban khong co ve la do nhieu Stroop gay ra. Chung co the la loi dem don gian hoac su so suat. Hay thu theo doi can than hon moi o ban dem.",
+    "japanese": "間違いはストループ干渉によるものではないようです。単純な数え間違いや見落としかもしれません。数えたマスを、もっと丁寧に確認してみましょう。"
   },
   "guidance_tips_header": {
     "zh-TW": "練習建議",
     "english": "Practice Tips",
     "spanish": "Consejos de Practica",
-    "vietnamese": "Meo luyen tap"
+    "vietnamese": "Meo luyen tap",
+    "japanese": "練習のコツ"
   },
   "guidance_tips_high_stroop": {
     "zh-TW": "從較少的顏色（3-4種）開始，然後逐漸增加。放慢速度——給您的大腦時間處理顏色，而不是文字。每天練習幾分鐘比一次長時間練習更有效。",
     "english": "Start with fewer colors (3-4) and work your way up. Slow down—give your brain time to process the color, not the word. A few minutes of daily practice is more effective than one long session.",
     "spanish": "Comienza con menos colores (3-4) y ve aumentando. Ve despacio—dale a tu cerebro tiempo para procesar el color, no la palabra. Unos minutos de practica diaria son mas efectivos que una sesion larga.",
-    "vietnamese": "Bat dau voi it mau hon (3-4) va tang dan. Cham lai—cho nao cua ban thoi gian xu ly mau, khong phai tu. Vai phut luyen tap hang ngay hieu qua hon mot buoi dai."
+    "vietnamese": "Bat dau voi it mau hon (3-4) va tang dan. Cham lai—cho nao cua ban thoi gian xu ly mau, khong phai tu. Vai phut luyen tap hang ngay hieu qua hon mot buoi dai.",
+    "japanese": "少ない色（3〜4色）から始めて、少しずつ増やしましょう。ゆっくり進めて、文字ではなく色を判断する時間を脳にあげてください。一度に長く練習するより、毎日数分ずつ練習するほうが効果的です。"
   },
   "guidance_tips_moderate_stroop": {
     "zh-TW": "您正在進步！嘗試專注於一種顏色來練習識別。使用選擇功能來幫助您組織計數。保持一致的練習以獲得最佳結果。",
     "english": "You're making progress! Try focusing on one color at a time to practice identification. Use the selection feature to help organize your counting. Keep practicing consistently for best results.",
     "spanish": "Estas progresando! Intenta enfocarte en un color a la vez para practicar la identificacion. Usa la funcion de seleccion para ayudar a organizar tu conteo. Sigue practicando consistentemente para mejores resultados.",
-    "vietnamese": "Ban dang tien bo! Hay thu tap trung vao mot mau mot luc de luyen tap nhan dien. Su dung tinh nang chon de giup to chuc viec dem. Tiep tuc luyen tap deu dan de co ket qua tot nhat."
+    "vietnamese": "Ban dang tien bo! Hay thu tap trung vao mot mau mot luc de luyen tap nhan dien. Su dung tinh nang chon de giup to chuc viec dem. Tiep tuc luyen tap deu dan de co ket qua tot nhat.",
+    "japanese": "上達しています！一度に一つの色に集中して、見分ける練習をしてみましょう。選択機能を使うと、数を整理しやすくなります。続けて練習すると、より良い結果につながります。"
   },
   "guidance_tips_mixed_errors": {
     "zh-TW": "嘗試使用選擇功能來標記您數過的方塊。逐行或逐色系統地進行。如果需要，休息一下再繼續。",
     "english": "Try using the selection feature to mark tiles as you count them. Work systematically row by row, or color by color. Take a break and come back if needed.",
     "spanish": "Intenta usar la funcion de seleccion para marcar las casillas mientras las cuentas. Trabaja sistematicamente fila por fila, o color por color. Toma un descanso y regresa si es necesario.",
-    "vietnamese": "Hay thu su dung tinh nang chon de danh dau cac o khi ban dem. Lam viec co he thong tung hang mot, hoac tung mau mot. Nghi ngoi va quay lai neu can."
+    "vietnamese": "Hay thu su dung tinh nang chon de danh dau cac o khi ban dem. Lam viec co he thong tung hang mot, hoac tung mau mot. Nghi ngoi va quay lai neu can.",
+    "japanese": "数えながら、選択機能でマスに印をつけてみましょう。1行ずつ、または1色ずつ順番に進めてください。必要なら休憩してから続けましょう。"
   },
   "guidance_tips_non_stroop": {
     "zh-TW": "嘗試使用選擇功能來標記和追蹤方塊。按顏色組織您的計數，並在移動到下一個之前雙重檢查每個計數。",
     "english": "Try using the selection feature to mark and track tiles. Organize your counting by color and double-check each count before moving to the next.",
     "spanish": "Intenta usar la funcion de seleccion para marcar y seguir las casillas. Organiza tu conteo por color y verifica cada conteo antes de pasar al siguiente.",
-    "vietnamese": "Hay thu su dung tinh nang chon de danh dau va theo doi cac o. To chuc viec dem theo mau va kiem tra kep moi so dem truoc khi chuyen sang mau tiep theo."
+    "vietnamese": "Hay thu su dung tinh nang chon de danh dau va theo doi cac o. To chuc viec dem theo mau va kiem tra kep moi so dem truoc khi chuyen sang mau tiep theo.",
+    "japanese": "選択機能を使ってマスに印をつけ、確認しましょう。色ごとに整理して数え、次の色に進む前にそれぞれの数をもう一度確かめてください。"
   }
 }

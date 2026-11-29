@@ -3,48 +3,56 @@
     "zh-TW": "黑",
     "english": "Black",
     "spanish": "Negro",
-    "vietnamese": "Den"
+    "vietnamese": "Den",
+    "japanese": "黒"
   },
   "BROWN": {
     "zh-TW": "棕",
     "english": "Brown",
     "spanish": "Cafe",
-    "vietnamese": "Nau"
+    "vietnamese": "Nau",
+    "japanese": "茶色"
   },
   "PURPLE": {
     "zh-TW": "紫",
     "english": "Purple",
     "spanish": "Morado",
-    "vietnamese": "Tim"
+    "vietnamese": "Tim",
+    "japanese": "紫"
   },
   "BLUE": {
     "zh-TW": "藍",
     "english": "Blue",
     "spanish": "Azul",
-    "vietnamese": "Xanh"
+    "vietnamese": "Xanh",
+    "japanese": "青"
   },
   "GRAY": {
     "zh-TW": "灰",
     "english": "Gray",
     "spanish": "Gris",
-    "vietnamese": "Xam"
+    "vietnamese": "Xam",
+    "japanese": "灰色"
   },
   "PINK": {
     "zh-TW": "粉",
     "english": "Pink",
     "spanish": "Rosa",
-    "vietnamese": "Hong"
+    "vietnamese": "Hong",
+    "japanese": "ピンク"
   },
   "ORANGE": {
     "zh-TW": "橙",
     "english": "Orange",
     "spanish": "Naranja",
-    "vietnamese": "Cam"
+    "vietnamese": "Cam",
+    "japanese": "オレンジ"
   },
   "YELLOW": {
     "zh-TW": "黃",
     "english": "Yellow",
     "spanish": "Amarillo",
-    "vietnamese": "Vang"
+    "vietnamese": "Vang",
+    "japanese": "黄色"
   }
 }

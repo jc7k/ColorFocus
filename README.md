@@ -29,7 +29,7 @@ I built this app so she can use it to practice and rehab during her recovery fro
 - **Apple-esque Design** - Clean, modern interface optimized for clarity
 
 ### Multi-language Support
-- **Full UI Localization** - Complete interface in Chinese, English, Spanish, and Vietnamese
+- **Full UI Localization** - Complete interface in Chinese, English, Spanish, Vietnamese, and Japanese
 - **73 Translatable Strings** - All UI text, instructions, and feedback messages
 
 ### Accessibility
@@ -53,6 +53,9 @@ I built this app so she can use it to practice and rehab during her recovery fro
 | English | Blue, Orange, Purple, Black, Brown, Pink, Gray, Yellow |
 | Spanish | Azul, Naranja, Morado, Negro, Cafe, Rosa, Gris, Amarillo |
 | Vietnamese | Xanh, Cam, Tim, Den, Nau, Hong, Xam, Vang |
+| Japanese | 青, オレンジ, 紫, 黒, 茶色, ピンク, 灰色, 黄色 |
+
+Japanese text (color labels, UI, and workbook) has not yet been reviewed by a native speaker.
 
 ## Difficulty Levels
 
@@ -140,7 +143,7 @@ All colors validated for deuteranopia, protanopia, and tritanopia accessibility.
 ```
 /shared/
   colors.json              # Single source of truth for colors
-  color_labels.json        # Multi-language color labels (8 colors × 4 languages)
+  color_labels.json        # Multi-language color labels (8 colors × 5 languages)
   ui_text.json             # Full UI localization (73 translatable strings)
 
 /frontend/
