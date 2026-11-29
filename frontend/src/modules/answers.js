@@ -211,15 +211,21 @@ export function renderAnswerInputs() {
     label.textContent = colorLabelsJson[token][state.currentLanguage];
     item.appendChild(label);
 
-    // Create input
-    const input = document.createElement('input');
-    input.type = 'number';
+    // Create dropdown of valid counts (no keyboard needed on phones)
+    const input = document.createElement('select');
     input.className = 'answer-input';
     input.id = `answer-${token}`;
-    input.min = '0';
-    input.max = String(maxInputValue);
-    input.placeholder = '?';
-    input.readOnly = true;
+    input.setAttribute('aria-label', colorLabelsJson[token][state.currentLanguage]);
+    const blank = document.createElement('option');
+    blank.value = '';
+    blank.textContent = '?';
+    input.appendChild(blank);
+    for (let n = 0; n <= maxInputValue; n++) {
+      const option = document.createElement('option');
+      option.value = String(n);
+      option.textContent = String(n);
+      input.appendChild(option);
+    }
     item.appendChild(input);
 
     // Create correct value span
@@ -229,15 +235,6 @@ export function renderAnswerInputs() {
     item.appendChild(correctSpan);
 
     answerGrid.appendChild(item);
-  });
-
-  // Add enter key handler
-  answerGrid.querySelectorAll('input').forEach(input => {
-    input.addEventListener('keypress', (e) => {
-      if (e.key === 'Enter') {
-        checkAnswers();
-      }
-    });
   });
 }
 
@@ -289,23 +286,6 @@ export function setMistakeCallbacks(calcDiscrepancies, updateButton) {
  */
 export function checkAnswers() {
   if (!state.currentPuzzle) return;
-
-  const totalTiles = state.currentGridSize * state.currentGridSize;
-  const totalAssigned = getTotalAssignedCount();
-
-  if (totalAssigned < totalTiles) {
-    const remaining = totalTiles - totalAssigned;
-    let message = getUIText('tiles_remaining') || "Please assign all tiles first. {count} tile(s) remaining.";
-    message = message.replace('{count}', String(remaining));
-
-    const panel = document.getElementById('stroopWarningPanel');
-    const titleEl = document.getElementById('stroopWarningTitle');
-    const messageEl = document.getElementById('stroopWarningMessage');
-    titleEl.textContent = getUIText('assignment_incomplete_title') || 'Assignment Incomplete';
-    messageEl.textContent = message;
-    panel.classList.add('visible');
-    return;
-  }
 
   state.setHasChecked(true);
   let correctCount = 0;

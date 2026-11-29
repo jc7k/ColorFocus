@@ -69,7 +69,7 @@ export function updateAllUIText() {
   if (subtitle) {
     const task = getUIText('task_instruction');
     const langDescriptor = getLanguageDescriptor();
-    subtitle.textContent = task.replace('{language}', langDescriptor);
+    subtitle.textContent = task.replace('{language_descriptor}', langDescriptor);
   }
 
   // Update reveal/hide button text based on current state
