@@ -698,5 +698,33 @@
     "spanish": "Intenta usar la funcion de seleccion para marcar y seguir las casillas. Organiza tu conteo por color y verifica cada conteo antes de pasar al siguiente.",
     "vietnamese": "Hay thu su dung tinh nang chon de danh dau va theo doi cac o. To chuc viec dem theo mau va kiem tra kep moi so dem truoc khi chuyen sang mau tiep theo.",
     "japanese": "選択機能を使ってマスに印をつけ、確認しましょう。色ごとに整理して数え、次の色に進む前にそれぞれの数をもう一度確かめてください。"
+  },
+  "stats_header": {
+    "zh-TW": "我的進度",
+    "english": "Your Progress",
+    "spanish": "Tu progreso",
+    "vietnamese": "Tien do cua ban",
+    "japanese": "あなたの記録"
+  },
+  "stats_completed": {
+    "zh-TW": "已完成題數",
+    "english": "Puzzles completed",
+    "spanish": "Rompecabezas completados",
+    "vietnamese": "So cau do da hoan thanh",
+    "japanese": "完了したパズル"
+  },
+  "stats_recent_accuracy": {
+    "zh-TW": "準確率（最近 10 題）",
+    "english": "Accuracy (last 10)",
+    "spanish": "Precision (ultimos 10)",
+    "vietnamese": "Do chinh xac (10 lan gan nhat)",
+    "japanese": "正答率（直近10回）"
+  },
+  "stats_streak": {
+    "zh-TW": "連續天數",
+    "english": "Day streak",
+    "spanish": "Dias seguidos",
+    "vietnamese": "So ngay lien tiep",
+    "japanese": "連続日数"
   }
 }

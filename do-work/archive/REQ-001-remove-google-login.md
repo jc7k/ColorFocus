@@ -4,6 +4,7 @@ title: Remove Google login
 status: completed
 claimed_at: 2026-11-29T15:15:52Z
 route: A
+commit: 723f0cb
 completed_at: 2026-11-29T15:18:03Z
 created_at: 2026-11-29T15:05:10Z
 user_request: UR-001

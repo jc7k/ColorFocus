@@ -43,7 +43,8 @@ I built this app so she can use it to practice and rehab during her recovery fro
 
 ### Persistence
 - **Preference Storage** - Language, difficulty, grid size, spacing, and sound settings saved via localStorage
-- **No Accounts** - Nothing is sent to a server; everything stays in the browser on this device
+- **Progress Stats** - Each checked puzzle is saved in the browser (`localStorage`); a "Your Progress" panel shows puzzles completed, accuracy over the last 10 puzzles, and a day streak
+- **No Accounts** - Nothing is sent to a server; everything stays in the browser on this device. Clearing site data erases the history
 
 ## Supported Languages
 

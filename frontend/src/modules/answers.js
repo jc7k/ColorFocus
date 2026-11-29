@@ -7,6 +7,7 @@ import { ALL_COLOR_TOKENS, sanitizeNumber } from './config.js';
 import { colorsJson, colorLabelsJson } from './data.js';
 import * as state from './state.js';
 import { getUIText } from './ui.js';
+import { addRecord, loadHistory, computeStats } from './history.js';
 
 // ===========================================
 // STROOP INTERFERENCE HELPERS
@@ -275,6 +276,9 @@ export function renderAnswerKey() {
 let calculateDiscrepanciesCallback = null;
 let updateIdentifyButtonCallback = null;
 
+// Puzzle whose result is already in the history (only the first answered check of a puzzle counts)
+let savedPuzzle = null;
+
 export function setMistakeCallbacks(calcDiscrepancies, updateButton) {
   calculateDiscrepanciesCallback = calcDiscrepancies;
   updateIdentifyButtonCallback = updateButton;
@@ -289,6 +293,7 @@ export function checkAnswers() {
   state.setHasChecked(true);
   let correctCount = 0;
   let totalOff = 0;
+  let anyAnswered = false;
 
   const maxValue = state.currentGridSize * state.currentGridSize;
 
@@ -297,6 +302,7 @@ export function checkAnswers() {
     const item = document.getElementById(`answer-item-${token}`);
     const correctSpan = document.getElementById(`correct-${token}`);
     const userAnswer = sanitizeNumber(input.value, 0, maxValue, 0);
+    if (input.value !== '') anyAnswered = true;
     const correct = state.correctAnswers[token];
 
     input.classList.remove('correct', 'incorrect');
@@ -316,6 +322,33 @@ export function checkAnswers() {
   });
 
   showResults(correctCount, state.activeColors.length, totalOff);
+
+  // Save once per puzzle, and not when Check is pressed with nothing filled in
+  if (anyAnswered && state.currentPuzzle !== savedPuzzle) {
+    savedPuzzle = state.currentPuzzle;
+    addRecord({
+      date: new Date().toISOString(),
+      seed: state.currentSeed,
+      gridSize: state.currentGridSize,
+      colors: state.activeColors.length,
+      difficulty: state.currentDifficulty,
+      language: state.currentLanguage,
+      correct: correctCount,
+      total: state.activeColors.length,
+      totalOff
+    });
+    renderStats();
+  }
+}
+
+/**
+ * Show stats from the locally saved history in the progress panel
+ */
+export function renderStats() {
+  const stats = computeStats(loadHistory());
+  document.getElementById('statsCompleted').textContent = String(stats.completed);
+  document.getElementById('statsAccuracy').textContent = stats.recentAccuracy === null ? '-' : `${stats.recentAccuracy}%`;
+  document.getElementById('statsStreak').textContent = String(stats.streak);
 }
 
 /**

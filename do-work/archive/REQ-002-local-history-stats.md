@@ -1,7 +1,10 @@
 ---
 id: REQ-002
 title: Local history and stats panel
-status: pending
+status: completed
+claimed_at: 2026-11-29T15:18:10Z
+route: B
+completed_at: 2026-11-29T15:21:40Z
 created_at: 2026-11-29T15:05:10Z
 user_request: UR-001
 related: [REQ-001, REQ-003]
@@ -96,3 +99,94 @@ See [user-requests/UR-001/input.md](./user-requests/UR-001/input.md) for complet
 - Marked `seed` in the record fields as an addition made at capture, not part of the list the user approved.
 
 *Verified by verify-request action*
+
+---
+
+## Triage
+
+**Route: B** - Medium
+
+**Reasoning:** Clear outcome with a named call site, but panel placement, the repeat-check rule and the i18n/storage patterns had to be read from the existing code.
+
+## Plan
+
+1. New pure module `frontend/src/modules/history.js`: `validateRecord`, `validateHistory`, `loadHistory`, `saveHistory`, `addRecord`, `computeStats`. Key `colorFocusHistory`, cap 500, try/catch around all storage access, validation reusing `VALID_LANGUAGES` / `VALID_DIFFICULTIES` from `config.js`.
+2. `answers.js`: after `showResults(...)` in `checkAnswers`, save one record (date, seed, grid size, colors, difficulty, language, correct, total, total off). Save only once per generated puzzle; add `renderStats()`.
+3. `puzzle.html`: a static "Your Progress" card below the answer key with three numbers, reusing `.results-summary` / `.result-stat`. Labels via `data-i18n`.
+4. `puzzle.css`: card styles from existing variables; hide in print.
+5. `index.js`: call `renderStats()` at startup.
+6. `shared/ui_text.json`: four keys in all five languages.
+7. Tests in `frontend/src/history.test.ts`; docs in CLAUDE.md and README.
+
+Open questions decided: recent accuracy = mean of the last 10 puzzles (stated in the label); streak = consecutive local calendar days, counted from today or from yesterday if nothing was done yet today; panel sits below the answer key, always visible.
+
+*Planned inline by the work action (no Plan agent spawned)*
+
+## Plan Verification
+
+**Source**: REQ-002 (16 items enumerated)
+**Pre-fix coverage**: 94% (15 full, 0 partial, 1 missing)
+**Post-fix coverage**: 100% (16/16 items addressed)
+
+| # | Requirement | Plan Step | Status |
+|---|------------|-----------|--------|
+| 1 | Append a record on Check at the old save call site | 2 | Full |
+| 2 | Record fields incl. seed | 2 | Full |
+| 3 | Cap, drop oldest | 1 | Full |
+| 4 | `colorFocus*` key pattern, validate on read, fall back to empty | 1 | Full |
+| 5 | Never throw when storage unavailable/full | 1 | Full |
+| 6 | Repeat Check does not double count | 2 | Full |
+| 7 | Panel: completed, recent accuracy, streak | 3 | Full |
+| 8 | Updates after each check | 2 | Full |
+| 9 | Text in ui_text.json, five languages, data-i18n | 3, 6 | Full |
+| 10 | Legible, existing variables, mobile-first | 3, 4 | Full |
+| 11 | Vitest tests for storage and stats | 7 | Full |
+| 12 | Pure logic in its own module | 1 | Full |
+| 13 | CLAUDE.md / README | 7 | Full |
+| 14 | No dependencies, no animation, minimal html/json changes | all | Full |
+| 15 | Both test suites | 7 | Full |
+| 16 | Check the page in a browser (iOS Safari / Android Chrome support) | -- | Missing -> Fixed (added a browser run to testing) |
+
+### Fixes Applied
+
+- Added a real-browser run of the page to the testing step.
+- During implementation, added one rule not in the plan: a Check with every answer left blank is not saved, so an accidental tap does not record 0%.
+
+*Verified by verify-plan action*
+
+## Exploration
+
+Done inline while planning:
+
+- `state.js` reads `colorFocus*` keys at load and validates with `config.js` functions; `config.js` already imports cleanly under vitest's node environment.
+- `ui.js` `updateAllUIText()` fills every `[data-i18n]` element, so static labels need no extra code.
+- `generatePuzzle()` stores a new array in `state.currentPuzzle` each time, so object identity tells whether a puzzle was already saved.
+- Existing strings for Spanish and Vietnamese are written without diacritics; the new strings follow that. `tests/test_japanese_language.py` requires a Japanese-script value for every key.
+
+*Explored by work action*
+
+## Implementation Summary
+
+- Created `frontend/src/modules/history.js` and `frontend/src/history.test.ts` (14 tests).
+- `answers.js`: save on first answered check of each puzzle; `renderStats()`.
+- `index.js`: `renderStats()` at startup.
+- `puzzle.html`: "Your Progress" card (19 lines). `puzzle.css`: `.stats-section` rules, hidden in print.
+- `shared/ui_text.json`: `stats_header`, `stats_completed`, `stats_recent_accuracy`, `stats_streak`.
+- README, CLAUDE.md, roadmap items 11 and 13 marked done.
+
+**Behavior decisions:** only the first answered check of a puzzle is saved (later checks show the correct counts, so they would inflate accuracy); regenerating the same seed counts as a new attempt; a puzzle checked after revealing the answer key is still saved.
+
+**Follow-up:** the new zh-TW, Spanish, Vietnamese and Japanese labels were written by the assistant and are not native-speaker reviewed.
+
+*Completed by work action (Route B)*
+
+## Testing
+
+**Tests run:** `uv run pytest -q`; `cd frontend && pnpm test`
+**Result:** ✓ 240 Python tests passing; ✓ 144 frontend tests passing (14 new in `history.test.ts`: validation, corrupt data, cap, storage errors, accuracy window, streak incl. month boundary)
+
+**Browser run (Chrome, 500px wide, local server):** empty history shows 0 / - / 0; blank Check saves nothing; first answered Check saves one record and updates the panel; second Check on the same puzzle does not add another; a new puzzle adds a second record; corrupt `colorFocusHistory` loads as empty with no console errors.
+
+**Not tested:** iOS Safari and Android Chrome on real devices. The once-per-puzzle rule lives in DOM code and is covered by the browser run, not by a unit test.
+
+*Verified by work action*

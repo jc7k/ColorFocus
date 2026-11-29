@@ -1009,6 +1009,23 @@ button.success:hover {
 }
 
 /* Donation QR Code Section */
+/* Progress Section (local history stats) */
+.stats-section {
+  background: var(--color-bg-card);
+  border-radius: var(--radius-lg);
+  padding: var(--space-xl);
+  box-shadow: var(--shadow-card);
+  margin-top: var(--space-xl);
+}
+.stats-section h2 {
+  font-size: 1rem;
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-lg);
+  color: var(--color-text-primary);
+}
+.stats-section .results-summary {
+  margin-bottom: 0;
+}
 .donation-section {
   background: var(--color-bg-card);
   border-radius: var(--radius-lg);
@@ -1584,6 +1601,7 @@ button.success:hover {
   .controls,
   .answer-section,
   .answer-key-section,
+  .stats-section,
   .donation-section,
   .modal-backdrop,
   .modal,

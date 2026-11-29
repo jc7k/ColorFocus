@@ -139,6 +139,7 @@ The main application is in `frontend/puzzle.html` — a single-file implementati
 - JavaScript puzzle generator (seeded PRNG for reproducibility)
 - Dynamic font sizing based on grid size, language, and viewport
 - LocalStorage persistence for user preferences
+- Local puzzle history: `frontend/src/modules/history.js` saves each checked result to the `colorFocusHistory` key in `localStorage` (newest 500 kept, validated on read) and computes the stats for the "Your Progress" panel. Only the first answered check of a puzzle is saved. There are no accounts and no server
 
 Key JavaScript patterns:
 - `currentGridSize`, `currentLanguage`, `currentSpacing` — state variables

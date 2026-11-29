@@ -49,6 +49,7 @@ import {
   checkAnswers,
   clearAnswers,
   toggleAnswerKey,
+  renderStats,
   randomSeed,
   hideStroopWarningPanel,
   setMistakeCallbacks
@@ -136,6 +137,9 @@ function initApp() {
 
   // Initialize UI text with current language
   updateAllUIText();
+
+  // Show saved progress stats
+  renderStats();
 
   // Initial puzzle generation
   generatePuzzleWithCallbacks();
