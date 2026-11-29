@@ -135,11 +135,13 @@ export function calculatePuzzleFontSize() {
   // vietnamese: 3-5 chars = 2.6
   // english: PURPLE/ORANGE/YELLOW = 6 chars = 4.2
   // spanish: AMARILLO = 8 chars = 4.2
+  // japanese: オレンジ = 4 full-width chars = 4.6
   const widthMultipliers = {
     'zh-TW': 1.15,
     english: 4.2,
     spanish: 4.2,
-    vietnamese: 2.6
+    vietnamese: 2.6,
+    japanese: 4.6
   };
 
   const multiplier = widthMultipliers[state.currentLanguage] || 4.2;

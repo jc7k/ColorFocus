@@ -41,6 +41,7 @@ LANGUAGE_NAMES = {
     Language.ENGLISH: "English",
     Language.SPANISH: "Español",
     Language.VIETNAMESE: "Tiếng Việt",
+    Language.JAPANESE: "日本語",
 }
 
 # Print-only labels. shared/color_labels.json keeps ASCII-only spellings for the
@@ -143,6 +144,27 @@ TEXT: Dict[Language, Dict[str, str]] = {
         "finish": "Bạn đã làm được! Hôm nay làm rất tốt.",
         "notes": "Ghi chú",
     },
+    Language.JAPANESE: {
+        "title": "ColorFocus 練習帳",
+        "how1": "それぞれのマスには、色の名前が色のついたインクで書かれています。文字の意味は気にせず、インクの色だけを見てください。",
+        "how2": "それぞれのインクの色のマスがいくつあるか数えて、数字を枠に書きましょう。",
+        "how3": "あわてなくて大丈夫です。時間制限はありません。終わったら、後ろのページで答え合わせをしましょう。",
+        "note": "この練習帳は家庭での練習用で、医学的な検査ではありません。問題が思ったより難しい場合や、"
+        "だんだん難しく感じるようになった場合は、医師やセラピストに伝えてください。",
+        "puzzle": "問題",
+        "count": "それぞれの「インクの色」のマスを数えて、下に数字を書きましょう。",
+        "key": "解答",
+        "log": "わたしの記録",
+        "date": "日付",
+        "correct": "正解数",
+        "welcome": "ようこそ！毎日少しずつの練習が大きな力になります。",
+        "start": "まずは軽い準備運動です。ゆっくりどうぞ。",
+        "keep": "いい調子です！その調子で続けましょう。",
+        "done": "よくできました！この章はおしまいです。",
+        "feel": "どうでしたか？",
+        "finish": "やりました！今日もよくがんばりました。",
+        "notes": "メモ",
+    },
 }
 
 CSS = """
@@ -153,6 +175,8 @@ section { page-break-after: always; }
 section:last-child { page-break-after: auto; }
 /* Noto Sans CJK lacks Vietnamese accents; use one font for the whole word */
 .vietnamese { font-family: "DejaVu Sans", sans-serif; }
+/* Japanese glyph forms for kanji shared with Chinese */
+.japanese { font-family: "Noto Sans CJK JP", "DejaVu Sans", sans-serif; }
 h1 { font-size: 28pt; margin: 0 0 4pt; color: #0B6E70; }
 h2 { font-size: 18pt; margin: 0 0 4pt; }
 /* Teal accent is deliberately not one of the puzzle ink colors */
@@ -210,6 +234,8 @@ def _grid_html(cells: Sequence[PuzzleCell], cols: int, language: Language) -> st
     font_pt = tile * 72 * (0.6 if longest == 1 else 1.45 / max(longest, 4))
     if language == Language.VIETNAMESE:
         font_pt *= 0.88  # DejaVu Sans is wider than Noto Sans
+    if language == Language.JAPANESE:
+        font_pt = tile * 72 * min(0.6, 0.8 / longest)  # Full-width characters, up to 4 (オレンジ)
     rows = []
     for start in range(0, len(cells), cols):
         tds = "".join(
@@ -247,7 +273,7 @@ def build_workbook_html(
     Build the full workbook as an HTML string.
 
     Args:
-        languages: Language codes (zh-TW, english, spanish, vietnamese), one section each.
+        languages: Language codes (zh-TW, english, spanish, vietnamese, japanese), one section each.
         seed: Seed for reproducible workbooks; a different seed gives new pages.
         name: Optional reader name printed on the cover.
         level: "standard" or "challenge" (larger grids, more colors, fewer matching words).
