@@ -87,6 +87,7 @@ class PuzzleGenerator:
         congruence_percentage: float = 0.125,
         language: Language = Language.ZH_TW,
         color_count: int = 4,
+        grid_size: int = 8,
     ):
         """
         Initialize the puzzle generator.
@@ -97,7 +98,11 @@ class PuzzleGenerator:
                                    Default 0.125 (12.5%) for maximum Stroop interference.
             language: Language for color labels (default: ZH_TW for Traditional Chinese).
             color_count: Number of colors to use (2-8, default 4 for accessibility).
+            grid_size: Rows and columns of the square grid (2-8, default 8).
         """
+        # Per-instance grid dimensions (override the 8x8 class defaults)
+        self.ROWS = self.COLS = max(2, min(8, grid_size))
+        self.TOTAL_CELLS = self.ROWS * self.COLS
         self.seed = seed if seed is not None else self._generate_seed()
         self.congruence_percentage = congruence_percentage
         self.language = language

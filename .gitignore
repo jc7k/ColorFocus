@@ -35,3 +35,7 @@ Thumbs.db
 # Claude Code - ignore local settings but track shared config
 .claude/settings.local.json
 .claude/statusline.sh
+
+# Generated PDF workbooks
+workbooks/
+.env*
