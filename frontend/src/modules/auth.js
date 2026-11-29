@@ -6,6 +6,7 @@
 import { createClient } from 'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm';
 import { getUIText } from './ui.js';
 import * as state from './state.js';
+import { isTrustedAvatarUrl } from './config.js';
 
 // ===========================================
 // SUPABASE CONFIGURATION
@@ -92,10 +93,10 @@ export function updateAuthUI(user) {
                         'User';
     userName.textContent = displayName;
 
-    // Use avatar URL or keep placeholder
+    // Use avatar URL or keep placeholder (only HTTPS images from Google's servers)
     const avatarUrl = user.user_metadata?.avatar_url ||
                       user.user_metadata?.picture;
-    if (avatarUrl) {
+    if (isTrustedAvatarUrl(avatarUrl)) {
       userAvatar.src = avatarUrl;
     }
     userAvatar.alt = `${displayName}'s avatar`;

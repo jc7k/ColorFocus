@@ -4,7 +4,7 @@
  */
 
 import { uiTextJson, colorLabelsJson, colorsJson } from './data.js';
-import { DIFFICULTY_PRESETS, SPACING_VALUES } from './config.js';
+import { DIFFICULTY_PRESETS, SPACING_VALUES, validateLanguage } from './config.js';
 import * as state from './state.js';
 
 // ===========================================
@@ -195,7 +195,7 @@ export function setGeneratePuzzleCallback(fn) {
 }
 
 export function applyModalSettings() {
-  const newLanguage = document.getElementById('modalLanguage').value;
+  const newLanguage = validateLanguage(document.getElementById('modalLanguage').value);
   const newSpacing = document.getElementById('modalSpacing').value;
   const newSound = document.getElementById('modalSoundToggle').checked;
   const newDifficulty = document.getElementById('modalDifficulty').value;
