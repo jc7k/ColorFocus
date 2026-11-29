@@ -77,6 +77,13 @@ uv run python -m backend.app.cli workbook --languages vietnamese,zh-TW,english,s
 ```
 Change `--seed` for a fresh set of pages. `--level challenge` uses larger grids with more colors; `--puzzles N` limits the puzzles per language (easiest first). Every page is written in its own language; all reader-facing text lives in `TEXT` in `services/workbook.py`. Output is US Letter; `workbooks/` is git-ignored.
 
+```bash
+# Two-hand mirror tracing workbook (landscape): cover with why/how, practice pages, log
+uv run python -m backend.app.cli workbook-trace --languages vietnamese,english --name Bố -o workbooks/trace.pdf
+uv run python -m backend.app.cli workbook-trace --steps 4 -o workbooks/trace-easy.pdf   # only the easiest steps
+```
+The tracing workbook has 12 steps, each printed twice; each step changes only one of shape, size or path width. `--start N` skips steps that already feel easy. Text lives in `TEXT` in `services/tracing.py` (Vietnamese and English only; Vietnamese not yet native-speaker reviewed).
+
 ### Deploy to Vercel
 ```bash
 vercel --prod
@@ -155,7 +162,8 @@ Located in `backend/app/`:
 - `models/puzzle.py` — PuzzleCell, PuzzleGrid, PuzzleMetadata dataclasses
 - `services/puzzle_generator.py` — Deterministic puzzle generation with seed support (`grid_size` 2-8, default 8)
 - `services/workbook.py` — Builds the printable workbook as HTML and converts it to PDF with WeasyPrint
-- `cli.py` — Local command-line entry point (`workbook` command)
+- `services/tracing.py` — Builds the two-hand mirror tracing workbook (SVG paths, left half mirrored onto the right); reuses CSS, faces and `write_pdf` from `workbook.py`
+- `cli.py` — Local command-line entry point (`workbook` and `workbook-trace` commands)
 
 ### Agent OS Workflow
 
